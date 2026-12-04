@@ -1,0 +1,5 @@
+﻿label,smita_code,Số ảnh,"Số mô hình sai (TB, /12)",% ảnh ≥ 6/12 sai,P(đúng) TB
+Normal,R,724,1.23,1.24,0.79
+Normal,W,114,1.06,0.88,0.8
+OPMD,R,24,6.69,66.67,0.43
+OPMD,W,24,8.67,83.33,0.34

@@ -1,0 +1,41 @@
+# =============================================================================
+# Cấu hình dữ liệu — ảnh lâm sàng khoang miệng (DL-COL)
+# Mọi đường dẫn tính từ thư mục gốc dự án.
+# =============================================================================
+
+seed: 42
+
+paths:
+  raw_dir: data/raw              # ảnh gốc: data/raw/<Nhãn>/*.jpg|png
+  split_root: data               # -> data/train, data/val, data/test (bản sao ảnh gốc)
+  processed_dir: data/processed  # ảnh đã tiền xử lý: data/processed/<split>/<Nhãn>/*.png
+  manifest: data/splits.csv      # danh sách ảnh + bệnh nhân + tập được gán
+  excluded: data/excluded.csv    # ảnh bị loại (xung đột nhãn) + lý do
+
+# Thứ tự nhãn = thứ tự mức độ nặng (dùng khi giải quyết xung đột nhãn).
+classes: [Normal, OPMD, OC]
+
+split:
+  ratios: {train: 0.70, val: 0.15, test: 0.15}
+  # Ảnh giống hệt nhau (cùng MD5) nằm ở nhiều nhãn: giữ ở nhãn NẶNG NHẤT, loại khỏi nhãn nhẹ hơn.
+  # Lý do: ảnh có tổn thương OPMD/OC không thể đồng thời là niêm mạc bình thường.
+  label_conflict_policy: keep_most_severe
+
+preprocess:
+  size: 512            # cạnh ảnh vuông sau letterbox (giữ tỉ lệ, KHÔNG cắt, KHÔNG méo)
+  pad_value: 0         # đệm màu đen (không dùng reflect: phản chiếu sẽ tạo "tổn thương giả")
+  clahe: false         # CLAHE nhẹ trên kênh L (LAB) — tuỳ chọn, mặc định tắt
+  clahe_clip: 1.5
+  clahe_grid: 8
+
+augment:
+  train_size: 224      # kích thước đầu vào mô hình
+  flip_horizontal: true
+  rotation_deg: 15     # ±15°
+  zoom: 0.10           # ±10%
+  translate: 0.05      # ±5%
+  brightness: 0.10     # ±10%
+  contrast: 0.10       # ±10%
+  # Cố ý KHÔNG dùng: đổi hue/saturation, grayscale, blur mạnh, cutout/random erasing,
+  # random crop mạnh, lật dọc — có thể làm mất/biến dạng đặc trưng màu & vị trí của tổn thương.
+  balance: sqrt        # lấy mẫu cân bằng lớp: none | sqrt | full

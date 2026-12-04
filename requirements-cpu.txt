@@ -1,0 +1,5 @@
+# Môi trường CPU — Windows (native)
+# TensorFlow >= 2.11 không còn hỗ trợ GPU trên Windows native => bản Windows chỉ chạy CPU.
+# Giữ phiên bản TensorFlow GIỐNG với requirements-gpu.txt để code chạy như nhau ở hai nơi.
+-r requirements.txt
+tensorflow==2.21.0

@@ -1,0 +1,19 @@
+# Môi trường Python (CPU - Windows). Môi trường GPU nằm ở ~/venvs/dl-col-gpu trong WSL.
+.venv/
+venv/
+
+# Cache Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Biến môi trường cục bộ
+.env
+
+# Dữ liệu ảnh và manifest cục bộ (không đưa dữ liệu lên GitHub)
+/data/
+
+# Kết quả thực nghiệm: giữ CSV/JSON/biểu đồ, bỏ file lớn và kết quả chạy thử
+checkpoints/**/model.keras
+checkpoints/features/
+checkpoints/_smoke/

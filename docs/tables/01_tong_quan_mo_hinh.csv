@@ -1,0 +1,13 @@
+﻿model,Nhóm,Mô hình,Đầu vào,Tổng tham số,Tham số huấn luyện,Epoch đã chạy (TB),Epoch tốt nhất (TB),Dừng sớm,"Thời gian huấn luyện (s, TB)"
+hsv_softmax,Đặc trưng thủ công,HSV hist + Softmax,vector 256 chiều,771,771,94.3,88.0,1/3,25.4
+hsv_svm,Đặc trưng thủ công,HSV hist + SVM,vector 256 chiều,771,771,61.3,46.3,3/3,15.6
+lab_softmax,Đặc trưng thủ công,Lab moments + Softmax,vector 9 chiều,30,30,100.0,100.0,0/3,23.9
+lab_svm,Đặc trưng thủ công,Lab moments + SVM,vector 9 chiều,30,30,43.3,28.3,3/3,11.4
+hog_softmax,Đặc trưng thủ công,HOG + Softmax,"vector 6,084 chiều","18,255","18,255",39.7,24.7,3/3,14.2
+hog_svm,Đặc trưng thủ công,HOG + SVM,"vector 6,084 chiều","18,255","18,255",43.3,28.3,3/3,14.4
+combined_softmax,Đặc trưng thủ công,Kết hợp + Softmax,"vector 6,349 chiều","19,050","19,050",27.7,12.7,3/3,10.4
+combined_svm,Đặc trưng thủ công,Kết hợp + SVM,"vector 6,349 chiều","19,050","19,050",43.3,28.3,3/3,14.6
+oralcnn_s,CNN tự thiết kế,OralCNN-S,ảnh 224×224×3,"299,123","298,643",28.0,13.0,3/3,65.4
+convnext_tiny,Transfer Learning,ConvNeXt-Tiny,ảnh 224×224×3,"27,822,435","2,307",64.3,49.3,3/3,269.3
+efficientnet_b4,Transfer Learning,EfficientNet-B4,ảnh 224×224×3,"17,679,202","5,379",31.7,16.7,3/3,188.6
+densenet121,Transfer Learning,DenseNet-121,ảnh 224×224×3,"7,040,579","3,075",46.3,31.3,3/3,269.3

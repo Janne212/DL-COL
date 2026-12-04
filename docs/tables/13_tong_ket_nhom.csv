@@ -1,0 +1,4 @@
+﻿Nhóm,Mô hình đại diện (val),F1 macro (test),AUC macro (test),Recall OPMD,Recall OC,Độ nhạy tổn thương,Báo động giả / seed,Tham số huấn luyện,Thời gian huấn luyện (s),Tốt nhất trên test,Lượt tổn thương đại diện bỏ sót
+Đặc trưng thủ công,HSV hist + SVM,0.463 ± 0.058,0.777 ± 0.042,0.281 ± 0.080,0.222 ± 0.192,0.288 ± 0.105,19.7 / 320,771,15.6,HSV hist + Softmax (F1 0.483),47/66
+CNN tự thiết kế,OralCNN-S,0.534 ± 0.051,0.898 ± 0.041,0.404 ± 0.061,0.111 ± 0.192,0.364 ± 0.045,3.3 / 320,"298,643",65.4,OralCNN-S (F1 0.534),42/66
+Transfer Learning,DenseNet-121,0.557 ± 0.102,0.975 ± 0.014,0.456 ± 0.061,0.111 ± 0.192,0.409 ± 0.079,4.3 / 320,"3,075",269.3,EfficientNet-B4 (F1 0.693),39/66

@@ -1,0 +1,6 @@
+# Môi trường GPU — WSL2 Ubuntu 22.04 + card NVIDIA
+# Extra [and-cuda] cài sẵn CUDA runtime, cuDNN, cuBLAS... dạng gói pip (nvidia-*-cu12),
+# nên KHÔNG cần cài CUDA Toolkit / cuDNN thủ công trong Ubuntu.
+# Giữ phiên bản TensorFlow GIỐNG với requirements-cpu.txt.
+-r requirements.txt
+tensorflow[and-cuda]==2.21.0

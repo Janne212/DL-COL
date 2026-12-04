@@ -1,0 +1,18 @@
+filename,patient_id,label,pred,correct,prob_Normal,prob_OPMD,prob_OC,confidence,prob_true,error_type,missed_lesion,processed_path,source_path
+Ca 2.png,CA2,OC,Normal,False,0.999998,1e-06,1e-06,0.999998,1e-06,OC→Normal,True,data/processed/test/OC/Ca 2_png.png,data/raw/OC/Ca 2.png
+Ca 10.JPEG,CA10,OC,Normal,False,0.89697,0.032833,0.070198,0.89697,0.070198,OC→Normal,True,data/processed/test/OC/Ca 10_jpeg.png,data/raw/OC/Ca 10.JPEG
+Ca 2.jpg,CA2,OC,Normal,False,0.857208,0.13994,0.002852,0.857208,0.002852,OC→Normal,True,data/processed/test/OC/Ca 2_jpg.png,data/raw/OC/Ca 2.jpg
+SMITA00238_R_LL.jpg,SMITA00238,OPMD,Normal,False,0.997028,0.002971,1e-06,0.997028,0.002971,OPMD→Normal,True,data/processed/test/OPMD/SMITA00238_R_LL_jpg.png,data/raw/OPMD/SMITA00238_R_LL.jpg
+SMITA00276_W_LB.jpg,SMITA00276,OPMD,Normal,False,0.988634,0.011365,2e-06,0.988634,0.011365,OPMD→Normal,True,data/processed/test/OPMD/SMITA00276_W_LB_jpg.png,data/raw/OPMD/SMITA00276_W_LB.jpg
+SMITA00012_W_LB2.jpeg,SMITA00012,OPMD,Normal,False,0.97154,0.02833,0.00013,0.97154,0.02833,OPMD→Normal,True,data/processed/test/OPMD/SMITA00012_W_LB2_jpeg.png,data/raw/OPMD/SMITA00012_W_LB2.jpeg
+SMITA00012_W_LB1.jpeg,SMITA00012,OPMD,Normal,False,0.966707,0.033252,4.1e-05,0.966707,0.033252,OPMD→Normal,True,data/processed/test/OPMD/SMITA00012_W_LB1_jpeg.png,data/raw/OPMD/SMITA00012_W_LB1.jpeg
+SMITA00012_W_LB3.jpeg,SMITA00012,OPMD,Normal,False,0.966388,0.033565,4.7e-05,0.966388,0.033565,OPMD→Normal,True,data/processed/test/OPMD/SMITA00012_W_LB3_jpeg.png,data/raw/OPMD/SMITA00012_W_LB3.jpeg
+SMITA00218_W_LB2.jpeg,SMITA00218,OPMD,Normal,False,0.922214,0.077755,3.1e-05,0.922214,0.077755,OPMD→Normal,True,data/processed/test/OPMD/SMITA00218_W_LB2_jpeg.png,data/raw/OPMD/SMITA00218_W_LB2.jpeg
+SMITA00184_W_LB.jpeg,SMITA00184,OPMD,Normal,False,0.880354,0.119541,0.000105,0.880354,0.119541,OPMD→Normal,True,data/processed/test/OPMD/SMITA00184_W_LB_jpeg.png,data/raw/OPMD/SMITA00184_W_LB.jpeg
+SMITA00019_R_LB.JPG,SMITA00019,OPMD,Normal,False,0.785206,0.214568,0.000226,0.785206,0.214568,OPMD→Normal,True,data/processed/test/OPMD/SMITA00019_R_LB_jpg.png,data/raw/OPMD/SMITA00019_R_LB.JPG
+SMITA00225_W_LB.jpeg,SMITA00225,OPMD,Normal,False,0.704925,0.29219,0.002886,0.704925,0.29219,OPMD→Normal,True,data/processed/test/OPMD/SMITA00225_W_LB_jpeg.png,data/raw/OPMD/SMITA00225_W_LB.jpeg
+SMITA00238_R_LB.jpg,SMITA00238,OPMD,Normal,False,0.652506,0.347415,7.9e-05,0.652506,0.347415,OPMD→Normal,True,data/processed/test/OPMD/SMITA00238_R_LB_jpg.png,data/raw/OPMD/SMITA00238_R_LB.jpg
+SMITA00019_W_LB.jpeg,SMITA00019,OPMD,Normal,False,0.577884,0.416794,0.005322,0.577884,0.416794,OPMD→Normal,True,data/processed/test/OPMD/SMITA00019_W_LB_jpeg.png,data/raw/OPMD/SMITA00019_W_LB.jpeg
+SMITA00022_R_LB.jpg,SMITA00022,OPMD,Normal,False,0.505005,0.493203,0.001792,0.505005,0.493203,OPMD→Normal,True,data/processed/test/OPMD/SMITA00022_R_LB_jpg.png,data/raw/OPMD/SMITA00022_R_LB.jpg
+SMITA00324_R_RB.jpg,SMITA00324,Normal,OPMD,False,0.052598,0.947401,1e-06,0.947401,0.052598,Normal→OPMD,False,data/processed/test/Normal/SMITA00324_R_RB_jpg.png,data/raw/Normal/SMITA00324_R_RB.jpg
+SMITA00019_R_VT.JPG,SMITA00019,Normal,OC,False,0.036512,0.10133,0.862158,0.862158,0.036512,Normal→OC,False,data/processed/test/Normal/SMITA00019_R_VT_jpg.png,data/raw/Normal/SMITA00019_R_VT.JPG

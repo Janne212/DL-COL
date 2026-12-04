@@ -1,0 +1,132 @@
+/* Giao diện demo — bám theo style slide thuyết trình:
+   navy #0B1F4B · xanh #1F5FBF · xanh sáng #3A9BD9 · xanh nhạt #8CCFFF
+   nền thẻ #F2F6FB · đường kẻ #E3E8EF · chữ #1F2937 · chữ phụ #6B7280
+   Tiêu đề Montserrat, nội dung Segoe UI / Inter. */
+
+:root {
+  --navy: #0B1F4B; --blue: #1F5FBF; --sky: #3A9BD9; --ice: #8CCFFF;
+  --card: #F2F6FB; --tint: #E8F0FB; --line: #E3E8EF; --ink: #1F2937; --muted: #6B7280;
+  --good: #2E8B57; --warning: #B7791F; --critical: #C53030;
+  --head: "Montserrat", "Segoe UI", sans-serif;
+  --body: "Segoe UI", "Inter", system-ui, sans-serif;
+}
+
+.gradio-container { max-width: 1320px !important; margin: 0 auto !important; font-family: var(--body); color: var(--ink); }
+footer { display: none !important; }
+
+/* ---------- Thanh gradient mảnh trên cùng (như slide nội dung) ---------- */
+.topbar { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--navy), var(--sky)); margin-bottom: 14px; }
+
+/* ---------- Hero (như slide tiêu đề) ---------- */
+.hero {
+  position: relative; overflow: hidden; border-radius: 18px; padding: 30px 36px 28px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 85% 30%, rgba(58,155,217,.95) 0%, rgba(58,155,217,0) 55%),
+    linear-gradient(115deg, #0d1330 0%, #12256a 38%, #1d56b0 72%, #2f8fd0 100%);
+}
+.hero .waves { position: absolute; right: -40px; bottom: -70px; width: 380px; opacity: .16; pointer-events: none; }
+/* Gradio tô màu chữ tối cho mọi thẻ con (.prose *), nên phải đặt màu trực tiếp cho từng thẻ chữ. */
+.hero .org { font-family: var(--head); font-size: 13px; line-height: 1.35; opacity: .95; color: #fff; }
+.hero .org b { font-weight: 700; color: #fff; }
+.hero .kicker { display: flex; align-items: center; gap: 14px; margin-top: 26px; color: #fff;
+  font-family: var(--head); font-size: 22px; font-weight: 500; }
+.hero .kicker span { color: #fff; }
+.hero .kicker .rule { width: 110px; height: 2px; background: var(--ice); }
+.hero h1 { font-family: var(--head) !important; font-weight: 500; font-size: 34px !important; line-height: 1.2;
+  margin: 10px 0 8px !important; color: #fff !important; max-width: 900px; }
+.hero .sub { font-family: "Inter", var(--body); font-style: italic; font-size: 17px; opacity: .92; color: #fff; }
+.hero .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
+  border: 1px solid rgba(140,207,255,.65); background: rgba(11,31,75,.35); font-size: 13px; color: #fff; }
+.chip b { color: var(--ice); font-weight: 600; }
+
+/* ---------- Nhãn mục: 01 —— Tên mục + tiêu đề lớn ---------- */
+.section { margin: 26px 0 6px; }
+.section .label { display: flex; align-items: center; gap: 10px; font-family: var(--head); font-size: 14px; }
+.section .label .num { color: var(--blue); font-weight: 600; }
+.section .label .rule { width: 32px; height: 2px; background: var(--blue); }
+.section .label .txt { color: var(--muted); font-weight: 600; }
+.section h2 { font-family: var(--head) !important; color: var(--navy) !important; font-weight: 500;
+  font-size: 26px !important; margin: 8px 0 2px !important; }
+.section p { color: var(--muted); margin: 2px 0 0; font-size: 14.5px; }
+
+/* ---------- Thẻ ---------- */
+.card { background: var(--card) !important; border: 1px solid var(--line) !important; border-radius: 16px !important;
+  padding: 14px !important; }
+.card-title { font-family: var(--head); color: var(--navy); font-weight: 600; font-size: 15px; display: flex; gap: 8px;
+  align-items: center; }
+.card-title .badge { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--navy); color: #fff; font-size: 12px; font-weight: 600; flex: none; }
+.card-desc { color: var(--muted); font-size: 12.5px; margin: 4px 0 8px; line-height: 1.4; min-height: 34px; }
+
+/* ---------- Thẻ kết quả (thẻ nhấn mạnh màu navy) ---------- */
+.result { background: var(--navy); color: #fff; border-radius: 16px; padding: 22px 24px; min-height: 360px;
+  border: 1px solid #1F5FB8; }
+.result .eyebrow { color: var(--ice); font-family: var(--head); font-size: 12.5px; letter-spacing: .12em; font-weight: 600; }
+.result .cls { font-family: var(--head); font-size: 40px; font-weight: 600; margin: 6px 0 0; line-height: 1.1; color: #fff; }
+.result .vi { color: #d7e6fb; font-size: 16px; margin-top: 2px; }
+.result .conf { display: flex; align-items: baseline; gap: 10px; margin: 16px 0 4px; }
+.result .conf .pct { font-family: var(--head); font-size: 46px; font-weight: 600; color: var(--ice); line-height: 1; }
+.result .conf .cap { color: #c9d8f0; font-size: 13.5px; }
+.result .bars { margin-top: 14px; display: grid; gap: 9px; }
+.bar-row { display: grid; grid-template-columns: 72px 1fr 64px; align-items: center; gap: 10px; font-size: 14px; }
+.bar-track { height: 12px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 6px; background: rgba(140,207,255,.55); }
+.bar-row.top .bar-fill { background: var(--ice); }
+.bar-row .v { text-align: right; font-variant-numeric: tabular-nums; }
+.bar-row.top { font-weight: 600; }
+.result .bar-row span { color: #fff; }  /* tên lớp + % trên nền navy (Gradio mặc định tô chữ tối) */
+.result .advice { margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(140,207,255,.25); font-size: 14px;
+  color: #e6eefb; line-height: 1.5; }
+.status { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12.5px;
+  font-weight: 600; background: #fff; margin-bottom: 8px; }
+.status.good { color: var(--good); } .status.warning { color: var(--warning); } .status.critical { color: var(--critical); }
+.result .note { margin-top: 10px; font-size: 12px; color: #a9bddc; font-style: italic; }
+.result.empty { display: grid; place-items: center; text-align: center; }
+.result.empty .hint { color: #c9d8f0; font-size: 15px; max-width: 320px; line-height: 1.5; }
+.result.empty .icon { font-size: 40px; color: var(--ice); margin-bottom: 8px; }
+
+/* Thanh xác suất bản sáng (trong mục quy trình) */
+.bars.light .bar-track { background: var(--line); }
+.bars.light .bar-fill { background: #b9d3f3; }
+.bars.light .bar-row.top .bar-fill { background: var(--blue); }
+.bars.light { display: grid; gap: 9px; color: var(--ink); }
+
+/* ---------- Thanh các bước (stepper) ---------- */
+.stepper { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; margin: 10px 0 4px; }
+.step { position: relative; padding: 0 8px; text-align: center; }
+.step::before { content: ""; position: absolute; top: 19px; left: -50%; width: 100%; height: 2px; background: var(--line); z-index: 0; }
+.step:first-child::before { display: none; }
+.step.done::before { background: var(--blue); }
+.step .dot { position: relative; z-index: 1; width: 40px; height: 40px; margin: 0 auto; border-radius: 50%; display: grid;
+  place-items: center; font-family: var(--head); font-weight: 600; background: #fff; color: var(--muted);
+  border: 2px solid var(--line); }
+.step.done .dot { background: var(--navy); color: #fff; border-color: var(--navy); }
+.step.final .dot { background: var(--blue); border-color: var(--blue); }
+.step .t { font-family: var(--head); font-weight: 600; color: var(--navy); font-size: 13.5px; margin-top: 8px; }
+.step .d { color: var(--muted); font-size: 12px; line-height: 1.35; margin-top: 3px; }
+.step .ms { display: inline-block; margin-top: 6px; font-size: 11.5px; color: var(--blue); background: var(--tint);
+  border-radius: 999px; padding: 1px 8px; font-variant-numeric: tabular-nums; }
+.step.final .ms { background: var(--blue); color: #fff; }
+
+/* ---------- Bảng xếp hạng ---------- */
+table.board { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.board th { text-align: left; color: var(--muted); font-weight: 600; border-bottom: 2px solid var(--line); padding: 8px 10px; }
+table.board td { border-bottom: 1px solid var(--line); padding: 7px 10px; font-variant-numeric: tabular-nums; }
+table.board td.num, table.board th.num { text-align: right; }
+table.board tr.best td { background: var(--tint); font-weight: 600; color: var(--navy); }
+.grp { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; background: #fff; border: 1px solid var(--line); color: var(--muted); }
+
+/* ---------- Footer như slide ---------- */
+.footer { margin-top: 26px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; justify-content: space-between;
+  gap: 16px; color: var(--muted); font-size: 13px; }
+.footer .warn { color: var(--navy); font-weight: 600; }
+
+/* Nút */
+button.primary { font-family: var(--head) !important; font-weight: 600 !important; }
+
+@media (max-width: 900px) {
+  .stepper { grid-template-columns: repeat(3, 1fr); row-gap: 18px; }
+  .hero h1 { font-size: 26px !important; }
+}

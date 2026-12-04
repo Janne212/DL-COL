@@ -1,0 +1,114 @@
+{
+  "model": "lab_svm",
+  "display": "Lab moments + SVM",
+  "group": "handcrafted",
+  "seed": 42,
+  "best_epoch": 24,
+  "best_val_loss": 0.19327490031719208,
+  "epochs_trained": 39,
+  "stopped_early": true,
+  "train_time_s": 10.57,
+  "n_params": 30,
+  "n_trainable_params": 30,
+  "finetune": null,
+  "quick": false,
+  "val": {
+    "n": 342,
+    "accuracy": 0.9269005847953217,
+    "balanced_accuracy": 0.36321271929824556,
+    "macro_precision": 0.4096093527231252,
+    "macro_recall": 0.36321271929824556,
+    "macro_f1": 0.372382968713244,
+    "weighted_precision": 0.8983186509187141,
+    "weighted_recall": 0.9269005847953217,
+    "weighted_f1": 0.9098829171257949,
+    "precision_Normal": 0.9431137724550899,
+    "recall_Normal": 0.984375,
+    "f1_Normal": 0.963302752293578,
+    "specificity_Normal": 0.13636363636363635,
+    "auc_Normal": 0.9113636363636364,
+    "support_Normal": 320,
+    "precision_OPMD": 0.2857142857142857,
+    "recall_OPMD": 0.10526315789473684,
+    "f1_OPMD": 0.15384615384615385,
+    "specificity_OPMD": 0.9845201238390093,
+    "auc_OPMD": 0.8999511161805442,
+    "support_OPMD": 19,
+    "precision_OC": 0.0,
+    "recall_OC": 0.0,
+    "f1_OC": 0.0,
+    "specificity_OC": 0.9970501474926253,
+    "auc_OC": 0.968534906588004,
+    "support_OC": 3,
+    "auc_macro": 0.9266165530440617,
+    "lesion_sensitivity": 0.13636363636363635,
+    "lesion_specificity": 0.984375,
+    "confusion_matrix": [
+      [
+        315,
+        4,
+        1
+      ],
+      [
+        17,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ]
+  },
+  "test": {
+    "n": 342,
+    "accuracy": 0.9298245614035088,
+    "balanced_accuracy": 0.34775219298245613,
+    "macro_precision": 0.39595660749506906,
+    "macro_recall": 0.34775219298245613,
+    "macro_f1": 0.35016078586846394,
+    "weighted_precision": 0.8914279040797259,
+    "weighted_recall": 0.9298245614035088,
+    "weighted_f1": 0.9063755596206058,
+    "precision_Normal": 0.9378698224852071,
+    "recall_Normal": 0.990625,
+    "f1_Normal": 0.9635258358662614,
+    "specificity_Normal": 0.045454545454545456,
+    "auc_Normal": 0.7536931818181818,
+    "support_Normal": 320,
+    "precision_OPMD": 0.25,
+    "recall_OPMD": 0.05263157894736842,
+    "f1_OPMD": 0.08695652173913043,
+    "specificity_OPMD": 0.9907120743034056,
+    "auc_OPMD": 0.686491771223725,
+    "support_OPMD": 19,
+    "precision_OC": 0.0,
+    "recall_OC": 0.0,
+    "f1_OC": 0.0,
+    "specificity_OC": 1.0,
+    "auc_OC": 0.8810226155358899,
+    "support_OC": 3,
+    "auc_macro": 0.7737358561925989,
+    "lesion_sensitivity": 0.045454545454545456,
+    "lesion_specificity": 0.990625,
+    "confusion_matrix": [
+      [
+        317,
+        3,
+        0
+      ],
+      [
+        18,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ]
+  },
+  "finished_at": "2026-12-04T10:00:39"
+}

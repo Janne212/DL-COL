@@ -1,0 +1,509 @@
+filename,label,patient_id,processed_path,n_evaluated,n_wrong,wrong_rate,n_models_wrong,most_common_wrong_pred,mean_prob_true,models_wrong
+Ca 2.png,OC,CA2,data/processed/test/OC/Ca 2_png.png,12,12,1.0,12,Normal,0.1667141666666667,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00014_W_LB2.jpeg,OPMD,SMITA00014,data/processed/train/OPMD/SMITA00014_W_LB2_jpeg.png,12,12,1.0,12,Normal,0.21204208333333333,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00004_W_LB.jpeg,OPMD,SMITA00004,data/processed/val/OPMD/SMITA00004_W_LB_jpeg.png,12,12,1.0,12,Normal,0.135897,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00176_W_LB.jpg,OPMD,SMITA00176,data/processed/train/OPMD/SMITA00176_W_LB_jpg.png,12,12,1.0,12,Normal,0.13941716666666668,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00012_W_LB1.jpeg,OPMD,SMITA00012,data/processed/test/OPMD/SMITA00012_W_LB1_jpeg.png,24,23,0.9583333333333334,12,Normal,0.15496404166666666,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00012_W_LB2.jpeg,OPMD,SMITA00012,data/processed/test/OPMD/SMITA00012_W_LB2_jpeg.png,24,23,0.9583333333333334,12,Normal,0.17634754166666666,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00012_W_LB3.jpeg,OPMD,SMITA00012,data/processed/test/OPMD/SMITA00012_W_LB3_jpeg.png,24,22,0.9166666666666666,11,Normal,0.12104954166666666,combined_softmax; combined_svm; convnext_tiny; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+Ca 4.jpg,OC,CA4,data/processed/val/OC/Ca 4_jpg.png,24,22,0.9166666666666666,12,Normal,0.20300679166666669,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00225_W_LB.jpeg,OPMD,SMITA00225,data/processed/test/OPMD/SMITA00225_W_LB_jpeg.png,12,11,0.9166666666666666,11,Normal,0.3086625,combined_softmax; combined_svm; convnext_tiny; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00014_W_LB1.jpeg,OPMD,SMITA00014,data/processed/train/OPMD/SMITA00014_W_LB1_jpeg.png,12,11,0.9166666666666666,11,Normal,0.24102075,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00014_W_RB.jpeg,OPMD,SMITA00014,data/processed/train/OPMD/SMITA00014_W_RB_jpeg.png,12,11,0.9166666666666666,11,Normal,0.13678491666666667,combined_softmax; combined_svm; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00017_W_RB.jpg,OPMD,SMITA00017,data/processed/train/OPMD/SMITA00017_W_RB_jpg.png,12,11,0.9166666666666666,11,Normal,0.271517,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+Ca 8.png,OC,CA8,data/processed/train/OC/Ca 8_png.png,12,11,0.9166666666666666,11,Normal,0.21505900000000003,combined_softmax; combined_svm; convnext_tiny; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00034_R_LB.JPG,OPMD,SMITA00034,data/processed/train/OPMD/SMITA00034_R_LB_jpg.png,12,11,0.9166666666666666,11,Normal,0.20699949999999998,combined_softmax; combined_svm; convnext_tiny; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00034_R_RB3.JPG,OPMD,SMITA00034,data/processed/train/OPMD/SMITA00034_R_RB3_jpg.png,12,11,0.9166666666666666,11,Normal,0.16626424999999997,combined_softmax; combined_svm; convnext_tiny; efficientnet_b4; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+Ca 10.JPEG,OC,CA10,data/processed/test/OC/Ca 10_jpeg.png,12,10,0.8333333333333334,10,Normal,0.2605385833333333,combined_softmax; combined_svm; convnext_tiny; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+Ca 2.jpg,OC,CA2,data/processed/test/OC/Ca 2_jpg.png,12,10,0.8333333333333334,10,Normal,0.22498949999999998,combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00218_W_LB2.jpeg,OPMD,SMITA00218,data/processed/test/OPMD/SMITA00218_W_LB2_jpeg.png,12,10,0.8333333333333334,10,Normal,0.31824199999999997,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00238_R_LL.jpg,OPMD,SMITA00238,data/processed/test/OPMD/SMITA00238_R_LL_jpg.png,12,10,0.8333333333333334,10,Normal,0.23684016666666666,combined_softmax; combined_svm; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00273_W_LB.jpg,OPMD,SMITA00273,data/processed/train/OPMD/SMITA00273_W_LB_jpg.png,12,10,0.8333333333333334,10,Normal,0.21446825,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00154_R_LB.jpg,OPMD,SMITA00154,data/processed/val/OPMD/SMITA00154_R_LB_jpg.png,12,10,0.8333333333333334,10,Normal,0.2581853333333333,combined_softmax; combined_svm; convnext_tiny; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+Ca 6.png,OC,CA6,data/processed/train/OC/Ca 6_png.png,12,9,0.75,9,Normal,0.3040135833333333,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00262_R_RB1.jpeg,OPMD,SMITA00262,data/processed/train/OPMD/SMITA00262_R_RB1_jpeg.png,12,9,0.75,9,Normal,0.2672015833333333,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; hsv_svm; lab_svm
+SMITA00004_W_RB.jpeg,OPMD,SMITA00004,data/processed/val/OPMD/SMITA00004_W_RB_jpeg.png,12,9,0.75,9,Normal,0.33041000000000004,combined_softmax; combined_svm; convnext_tiny; densenet121; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00034_R_RB1.JPG,OPMD,SMITA00034,data/processed/train/OPMD/SMITA00034_R_RB1_jpg.png,12,9,0.75,9,Normal,0.27067108333333334,convnext_tiny; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+Ca 4.png,OC,CA4,data/processed/val/OC/Ca 4_png.png,24,17,0.7083333333333334,10,Normal,0.2696467083333333,combined_softmax; combined_svm; convnext_tiny; densenet121; efficientnet_b4; hog_softmax; hog_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00276_W_LB.jpg,OPMD,SMITA00276,data/processed/test/OPMD/SMITA00276_W_LB_jpg.png,24,16,0.6666666666666666,9,Normal,0.3248905416666667,combined_softmax; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00019_W_LB.jpeg,OPMD,SMITA00019,data/processed/test/OPMD/SMITA00019_W_LB_jpeg.png,12,8,0.6666666666666666,8,Normal,0.47318383333333336,convnext_tiny; efficientnet_b4; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00035_R_RB.JPG,OPMD,SMITA00035,data/processed/test/OPMD/SMITA00035_R_RB_jpg.png,12,8,0.6666666666666666,8,Normal,0.3709965,combined_softmax; convnext_tiny; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00225_W_RB.jpeg,OPMD,SMITA00225,data/processed/test/OPMD/SMITA00225_W_RB_jpeg.png,12,8,0.6666666666666666,8,Normal,0.31880966666666666,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00002_W_LB3.jpeg,Normal,SMITA00002,data/processed/train/Normal/SMITA00002_W_LB3_jpeg.png,12,8,0.6666666666666666,8,OPMD,0.35034058333333334,combined_softmax; combined_svm; convnext_tiny; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; oralcnn_s
+SMITA00291_R_RB.jpeg,OPMD,SMITA00291,data/processed/val/OPMD/SMITA00291_R_RB_jpeg.png,12,8,0.6666666666666666,8,Normal,0.3298175833333334,combined_softmax; combined_svm; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_svm
+SMITA00157_R_LL.jpeg,Normal,SMITA00157,data/processed/train/Normal/SMITA00157_R_LL_jpeg.png,12,8,0.6666666666666666,8,OC,0.39080425,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00176_W_RB.jpg,OPMD,SMITA00176,data/processed/train/OPMD/SMITA00176_W_RB_jpg.png,12,8,0.6666666666666666,8,Normal,0.2944193333333333,convnext_tiny; densenet121; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00184_W_LB.jpeg,OPMD,SMITA00184,data/processed/test/OPMD/SMITA00184_W_LB_jpeg.png,24,15,0.625,8,Normal,0.38510212499999996,combined_softmax; combined_svm; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00238_R_RB.jpg,OPMD,SMITA00238,data/processed/test/OPMD/SMITA00238_R_RB_jpg.png,12,7,0.5833333333333334,7,Normal,0.39378033333333323,combined_softmax; combined_svm; convnext_tiny; hog_softmax; hog_svm; lab_softmax; lab_svm
+SMITA00262_R_RB2.jpeg,OPMD,SMITA00262,data/processed/train/OPMD/SMITA00262_R_RB2_jpeg.png,12,7,0.5833333333333334,7,Normal,0.36206941666666664,combined_softmax; combined_svm; densenet121; hog_softmax; hog_svm; lab_svm; oralcnn_s
+SMITA00291_R_LB.jpeg,OPMD,SMITA00291,data/processed/val/OPMD/SMITA00291_R_LB_jpeg.png,12,7,0.5833333333333334,7,Normal,0.42186708333333334,combined_svm; convnext_tiny; efficientnet_b4; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00031_R_LA.JPG,Normal,SMITA00031,data/processed/train/Normal/SMITA00031_R_LA_jpg.png,12,7,0.5833333333333334,7,OPMD,0.4480475833333333,combined_softmax; combined_svm; hog_svm; hsv_softmax; hsv_svm; lab_softmax; oralcnn_s
+SMITA00060_R_LB.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_LB_jpeg.png,12,7,0.5833333333333334,7,OPMD,0.3262955,combined_softmax; combined_svm; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; oralcnn_s
+SMITA00060_R_UL.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_UL_jpeg.png,12,7,0.5833333333333334,7,OPMD,0.4152740833333333,combined_softmax; combined_svm; convnext_tiny; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00157_R_LB.jpeg,Normal,SMITA00157,data/processed/train/Normal/SMITA00157_R_LB_jpeg.png,12,7,0.5833333333333334,7,OPMD,0.5148473333333333,convnext_tiny; densenet121; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; oralcnn_s
+SMITA00273_W_RB.jpg,OPMD,SMITA00273,data/processed/train/OPMD/SMITA00273_W_RB_jpg.png,12,7,0.5833333333333334,7,Normal,0.3446769166666666,convnext_tiny; densenet121; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00177_W_RB.jpg,OPMD,SMITA00177,data/processed/train/OPMD/SMITA00177_W_RB_jpg.png,24,12,0.5,7,Normal,0.5666907499999999,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; lab_softmax; lab_svm
+SMITA00148_R_RB.jpeg,Normal,SMITA00148,data/processed/test/Normal/SMITA00148_R_RB_jpeg.png,12,6,0.5,6,OC,0.5349981666666667,combined_softmax; convnext_tiny; densenet121; efficientnet_b4; hsv_softmax; hsv_svm
+SMITA00238_R_LB.jpg,OPMD,SMITA00238,data/processed/test/OPMD/SMITA00238_R_LB_jpg.png,12,6,0.5,6,Normal,0.45691758333333327,combined_svm; hog_softmax; hog_svm; hsv_svm; lab_svm; oralcnn_s
+SMITA00073_R_RB.jpg,OPMD,SMITA00073,data/processed/train/OPMD/SMITA00073_R_RB_jpg.png,12,6,0.5,6,Normal,0.4300774166666667,combined_softmax; combined_svm; hsv_softmax; hsv_svm; lab_svm; oralcnn_s
+SMITA00262_R_LB.jpeg,OPMD,SMITA00262,data/processed/train/OPMD/SMITA00262_R_LB_jpeg.png,12,6,0.5,6,Normal,0.45572075,hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00107_R_LB.jpeg,OPMD,SMITA00107,data/processed/val/OPMD/SMITA00107_R_LB_jpeg.png,12,6,0.5,6,Normal,0.5491978333333334,combined_softmax; combined_svm; densenet121; hog_softmax; hog_svm; lab_svm
+SMITA00074_R_VT.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_VT_jpeg.png,12,6,0.5,6,OPMD,0.4102875833333333,combined_softmax; combined_svm; hog_softmax; hsv_softmax; hsv_svm; lab_softmax
+SMITA00157_R_UA.jpeg,Normal,SMITA00157,data/processed/train/Normal/SMITA00157_R_UA_jpeg.png,12,6,0.5,6,OPMD,0.5582069166666667,efficientnet_b4; hog_softmax; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00034_R_RB2.JPG,OPMD,SMITA00034,data/processed/train/OPMD/SMITA00034_R_RB2_jpg.png,12,6,0.5,6,Normal,0.48933175000000007,convnext_tiny; efficientnet_b4; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00114_R_RB.jpeg,Normal,SMITA00114,data/processed/val/Normal/SMITA00114_R_RB_jpeg.png,12,6,0.5,6,OPMD,0.3622988333333333,combined_softmax; combined_svm; convnext_tiny; efficientnet_b4; hsv_softmax; hsv_svm
+SMITA00185_W_LL.jpeg,Normal,SMITA00185,data/processed/val/Normal/SMITA00185_W_LL_jpeg.png,24,11,0.4583333333333333,6,OC,0.5498120833333333,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA00304_R_LB.jpeg,OPMD,SMITA00304,data/processed/val/OPMD/SMITA00304_R_LB_jpeg.png,24,11,0.4583333333333333,8,Normal,0.5607885,convnext_tiny; densenet121; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_svm; oralcnn_s
+SMITA00019_R_VT.JPG,Normal,SMITA00019,data/processed/test/Normal/SMITA00019_R_VT_jpg.png,12,5,0.4166666666666667,5,OC,0.5244320833333335,combined_softmax; combined_svm; hog_softmax; hog_svm; oralcnn_s
+SMITA000243_R_LB.jpeg,Normal,SMITA00243,data/processed/test/Normal/SMITA000243_R_LB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5860263333333332,combined_svm; densenet121; efficientnet_b4; hsv_softmax; lab_softmax
+SMITA00045_R_RB.JPG,Normal,SMITA00045,data/processed/test/Normal/SMITA00045_R_RB_jpg.png,12,5,0.4166666666666667,5,OC,0.5839616666666666,combined_softmax; combined_svm; hog_softmax; hog_svm; lab_softmax
+SMITA00081_R_RB.jpeg,Normal,SMITA00081,data/processed/test/Normal/SMITA00081_R_RB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5500744166666667,combined_softmax; combined_svm; hog_svm; hsv_softmax; hsv_svm
+SMITA00106_R_DT.jpeg,Normal,SMITA00106,data/processed/test/Normal/SMITA00106_R_DT_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5756918333333333,combined_softmax; combined_svm; hsv_softmax; hsv_svm; lab_softmax
+SMITA00158_R_LB.jpeg,Normal,SMITA00158,data/processed/test/Normal/SMITA00158_R_LB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.4749613333333333,combined_softmax; combined_svm; efficientnet_b4; hog_softmax; hog_svm
+SMITA00161_R_RB.jpg,Normal,SMITA00161,data/processed/test/Normal/SMITA00161_R_RB_jpg.png,12,5,0.4166666666666667,5,OPMD,0.5413564166666666,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax
+SMITA00019_R_LB.JPG,OPMD,SMITA00019,data/processed/test/OPMD/SMITA00019_R_LB_jpg.png,12,5,0.4166666666666667,5,Normal,0.50699975,densenet121; hog_softmax; lab_softmax; lab_svm; oralcnn_s
+SMITA00019_R_RB.JPG,OPMD,SMITA00019,data/processed/test/OPMD/SMITA00019_R_RB_jpg.png,12,5,0.4166666666666667,5,Normal,0.5253324166666666,densenet121; hog_svm; hsv_softmax; hsv_svm; lab_svm
+SMITA00002_W_RB.jpeg,Normal,SMITA00002,data/processed/train/Normal/SMITA00002_W_RB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.4270126666666667,combined_softmax; combined_svm; densenet121; hsv_softmax; hsv_svm
+SMITA00072_R_VT.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_VT_jpeg.png,12,5,0.4166666666666667,5,OC,0.5360470833333334,combined_softmax; combined_svm; hsv_softmax; lab_softmax; lab_svm
+SMITA00104_R_LB.jpeg,Normal,SMITA00104,data/processed/train/Normal/SMITA00104_R_LB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.4803118333333334,combined_softmax; combined_svm; hog_softmax; hog_svm; lab_softmax
+SMITA00107_R_UA.jpeg,Normal,SMITA00107,data/processed/val/Normal/SMITA00107_R_UA_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5294372500000001,combined_softmax; combined_svm; hsv_softmax; hsv_svm; lab_softmax
+SMITA00107_R_VT.jpeg,Normal,SMITA00107,data/processed/val/Normal/SMITA00107_R_VT_jpeg.png,12,5,0.4166666666666667,5,OC,0.5245074166666667,combined_softmax; efficientnet_b4; lab_softmax; lab_svm; oralcnn_s
+SMITA00131_R_LA.jpg,Normal,SMITA00131,data/processed/val/Normal/SMITA00131_R_LA_jpg.png,12,5,0.4166666666666667,5,OPMD,0.5599808333333334,combined_softmax; combined_svm; hog_softmax; hog_svm; oralcnn_s
+SMITA00308_R_LB.jpg,Normal,SMITA00308,data/processed/val/Normal/SMITA00308_R_LB_jpg.png,12,5,0.4166666666666667,5,OPMD,0.5476450833333334,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax
+SMITA00107_R_RB.jpeg,OPMD,SMITA00107,data/processed/val/OPMD/SMITA00107_R_RB_jpeg.png,12,5,0.4166666666666667,5,Normal,0.5719115833333334,combined_softmax; combined_svm; hog_svm; hsv_softmax; lab_svm
+SMITA00220_W_RB.jpeg,OPMD,SMITA00220,data/processed/val/OPMD/SMITA00220_W_RB_jpeg.png,12,5,0.4166666666666667,5,Normal,0.580549,combined_softmax; combined_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00020_R_UL.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_UL_jpg.png,12,5,0.4166666666666667,5,OC,0.5421309999999999,combined_softmax; combined_svm; hog_softmax; lab_softmax; lab_svm
+SMITA00020_W_RB.jpg,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_W_RB_jpg.png,12,5,0.4166666666666667,5,OC,0.50775,combined_softmax; combined_svm; hog_softmax; hsv_softmax; hsv_svm
+SMITA00060_R_DT.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_DT_jpeg.png,12,5,0.4166666666666667,5,OC,0.5748743333333333,combined_softmax; combined_svm; hog_softmax; lab_softmax; lab_svm
+SMITA00060_R_LA.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_LA_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5316255833333334,combined_softmax; combined_svm; hog_softmax; hog_svm; lab_softmax
+SMITA00074_R_DT.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_DT_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.54498975,combined_softmax; combined_svm; hog_softmax; hsv_softmax; hsv_svm
+SMITA00074_R_UL.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_UL_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5576875833333333,combined_softmax; combined_svm; hsv_softmax; hsv_svm; lab_softmax
+SMITA00090_R_DT.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_DT_jpg.png,12,5,0.4166666666666667,5,OC,0.5924056666666665,combined_softmax; combined_svm; hog_softmax; hog_svm; lab_softmax
+SMITA00115_R_LB.jpeg,Normal,SMITA00115,data/processed/train/Normal/SMITA00115_R_LB_jpeg.png,12,5,0.4166666666666667,5,OPMD,0.5571444166666667,combined_softmax; efficientnet_b4; hog_softmax; hsv_softmax; hsv_svm
+SMITA00157_R_LA.jpeg,Normal,SMITA00157,data/processed/train/Normal/SMITA00157_R_LA_jpeg.png,12,5,0.4166666666666667,5,OC,0.5025061666666667,combined_softmax; convnext_tiny; densenet121; hog_softmax; hog_svm
+SMITA00204_R_LB.jpg,Normal,SMITA00204,data/processed/val/Normal/SMITA00204_R_LB_jpg.png,12,5,0.4166666666666667,5,OPMD,0.4916763333333334,combined_softmax; combined_svm; convnext_tiny; hog_softmax; hog_svm
+SMITA00044_R_LL.JPG,Normal,SMITA00044,data/processed/test/Normal/SMITA00044_R_LL_jpg.png,24,9,0.375,6,OPMD,0.54647275,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA00264_R_LB.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_LB_jpeg.png,24,9,0.375,5,OPMD,0.5598754583333333,combined_softmax; combined_svm; efficientnet_b4; hog_softmax; hog_svm
+SMITA00338_R_RB.jpeg,Normal,SMITA00338,data/processed/train/Normal/SMITA00338_R_RB_jpeg.png,24,9,0.375,6,OC,0.53070575,combined_softmax; combined_svm; hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA00110_R_DT.jpeg,Normal,SMITA00110,data/processed/test/Normal/SMITA00110_R_DT_jpeg.png,24,8,0.3333333333333333,7,OC,0.6419782083333333,combined_softmax; hog_softmax; hog_svm; hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00092_R_VT.jpg,Normal,SMITA00092,data/processed/train/Normal/SMITA00092_R_VT_jpg.png,24,8,0.3333333333333333,4,OPMD,0.6662990833333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00186_W_RB.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_RB_jpg.png,24,8,0.3333333333333333,4,OPMD,0.6018645833333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00264_R_LL.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_LL_jpeg.png,24,8,0.3333333333333333,4,OPMD,0.6184863749999999,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00015_W_RB.jpeg,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_W_RB_jpeg.png,12,4,0.3333333333333333,4,OC,0.5936186666666666,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00019_W_DT.jpg,Normal,SMITA00019,data/processed/test/Normal/SMITA00019_W_DT_jpg.png,12,4,0.3333333333333333,4,OC,0.6508895,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA000243_R_LL.jpeg,Normal,SMITA00243,data/processed/test/Normal/SMITA000243_R_LL_jpeg.png,12,4,0.3333333333333333,4,OC,0.6323279166666668,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00076_R_DT.jpeg,Normal,SMITA00076,data/processed/test/Normal/SMITA00076_R_DT_jpeg.png,12,4,0.3333333333333333,4,OC,0.67292475,combined_softmax; combined_svm; lab_softmax; lab_svm
+SMITA00076_R_LB.jpeg,Normal,SMITA00076,data/processed/test/Normal/SMITA00076_R_LB_jpeg.png,12,4,0.3333333333333333,4,OC,0.5959258333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00076_R_LL.jpeg,Normal,SMITA00076,data/processed/test/Normal/SMITA00076_R_LL_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5817472499999999,combined_softmax; combined_svm; lab_softmax; lab_svm
+SMITA00081_R_DT.jpeg,Normal,SMITA00081,data/processed/test/Normal/SMITA00081_R_DT_jpeg.png,12,4,0.3333333333333333,4,OC,0.63069725,combined_softmax; combined_svm; hsv_softmax; hsv_svm
+SMITA00081_R_LB.jpeg,Normal,SMITA00081,data/processed/test/Normal/SMITA00081_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6186831666666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00125_R_LB.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_LB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.5986158333333332,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00133_R_LB.jpg,Normal,SMITA00133,data/processed/test/Normal/SMITA00133_R_LB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.57765725,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00133_R_RB.jpg,Normal,SMITA00133,data/processed/test/Normal/SMITA00133_R_RB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6230085000000001,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00143_R_DT.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_DT_jpeg.png,12,4,0.3333333333333333,4,OC,0.6052024166666666,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00190_R_DT.jpeg,Normal,SMITA00190,data/processed/test/Normal/SMITA00190_R_DT_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6696771666666667,hsv_softmax; hsv_svm; lab_softmax; lab_svm
+SMITA00225_W_LL.jpeg,Normal,SMITA00225,data/processed/test/Normal/SMITA00225_W_LL_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5638093333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00245_R_UA.jpg,Normal,SMITA00245,data/processed/test/Normal/SMITA00245_R_UA_jpg.png,12,4,0.3333333333333333,4,OPMD,0.7221899999999999,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00286_R_LB.jpeg,Normal,SMITA00286,data/processed/test/Normal/SMITA00286_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6574240833333335,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00295_R_LB.jpeg,Normal,SMITA00295,data/processed/test/Normal/SMITA00295_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6439823333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00310_R_LL.jpg,Normal,SMITA00310,data/processed/test/Normal/SMITA00310_R_LL_jpg.png,12,4,0.3333333333333333,4,OC,0.61234575,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00310_R_UL.jpg,Normal,SMITA00310,data/processed/test/Normal/SMITA00310_R_UL_jpg.png,12,4,0.3333333333333333,4,OPMD,0.5356096666666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00316_R_LB.jpg,Normal,SMITA00316,data/processed/test/Normal/SMITA00316_R_LB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.55364225,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00317_R_LL.jpg,Normal,SMITA00317,data/processed/test/Normal/SMITA00317_R_LL_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6131829999999999,combined_softmax; combined_svm; hog_softmax; lab_softmax
+SMITA00324_R_LB.jpg,Normal,SMITA00324,data/processed/test/Normal/SMITA00324_R_LB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.5514208333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00334_R_VT.jpeg,Normal,SMITA00334,data/processed/test/Normal/SMITA00334_R_VT_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.664242,combined_softmax; hsv_softmax; hsv_svm; lab_softmax
+SMITA00019_W_RB.jpeg,OPMD,SMITA00019,data/processed/test/OPMD/SMITA00019_W_RB_jpeg.png,12,4,0.3333333333333333,4,Normal,0.5773445833333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00022_R_LB.jpg,OPMD,SMITA00022,data/processed/test/OPMD/SMITA00022_R_LB_jpg.png,12,4,0.3333333333333333,4,Normal,0.6960258333333332,hsv_svm; lab_softmax; lab_svm; oralcnn_s
+SMITA00035_R_LB.JPG,OPMD,SMITA00035,data/processed/test/OPMD/SMITA00035_R_LB_jpg.png,12,4,0.3333333333333333,4,Normal,0.6164693333333333,convnext_tiny; densenet121; lab_softmax; lab_svm
+SMITA00014_W_UL.jpeg,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_W_UL_jpeg.png,12,4,0.3333333333333333,4,OC,0.6392200833333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00017_R_RB.JPG,Normal,SMITA00017,data/processed/train/Normal/SMITA00017_R_RB_jpg.png,12,4,0.3333333333333333,4,OC,0.5995758333333334,hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA000235_R_RB.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_RB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5208843333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00072_R_LL1.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_LL1_jpeg.png,12,4,0.3333333333333333,4,OC,0.6189330833333334,hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA00192_R_UA.jpg,Normal,SMITA00192,data/processed/train/Normal/SMITA00192_R_UA_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6374594166666666,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00228_R_RB.jpg,Normal,SMITA00228,data/processed/train/Normal/SMITA00228_R_RB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.5994398333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00290_R_UL.jpeg,Normal,SMITA00290,data/processed/train/Normal/SMITA00290_R_UL_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5698439999999999,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00292_R_LB.jpeg,Normal,SMITA00292,data/processed/train/Normal/SMITA00292_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6005348333333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00306_R_RB.jpg,Normal,SMITA00306,data/processed/train/Normal/SMITA00306_R_RB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6181668333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00107_R_DT.jpeg,Normal,SMITA00107,data/processed/val/Normal/SMITA00107_R_DT_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6644519166666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00131_R_UA.jpg,Normal,SMITA00131,data/processed/val/Normal/SMITA00131_R_UA_jpg.png,12,4,0.3333333333333333,4,OC,0.6472104999999999,combined_softmax; combined_svm; hog_softmax; lab_softmax
+SMITA00220_W_LB.jpeg,Normal,SMITA00220,data/processed/val/Normal/SMITA00220_W_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5446779999999999,combined_svm; efficientnet_b4; hog_softmax; hog_svm
+SMITA00344_R_LB.jpeg,Normal,SMITA00344,data/processed/val/Normal/SMITA00344_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6149948333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA000254_R_UA.jpeg,Normal,SMITA00254,data/processed/train/Normal/SMITA000254_R_UA_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6582131666666666,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA000256_R_UA.jpeg,Normal,SMITA00256,data/processed/train/Normal/SMITA000256_R_UA_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6304471666666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00031_R_LB.JPG,Normal,SMITA00031,data/processed/train/Normal/SMITA00031_R_LB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6058689166666668,combined_svm; densenet121; hog_softmax; hsv_svm
+SMITA00034_R_LL.JPG,Normal,SMITA00034,data/processed/train/Normal/SMITA00034_R_LL_jpg.png,12,4,0.3333333333333333,4,OC,0.6232935000000001,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00055_R_LA.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_LA_jpg.png,12,4,0.3333333333333333,4,OC,0.6847123333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00060_R_UA.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_UA_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.6134693333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00074_R_LB.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_LB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5983901666666666,combined_softmax; combined_svm; hog_softmax; lab_softmax
+SMITA00074_R_LL.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_LL_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.5469576666666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00074_R_RB.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_RB_jpeg.png,12,4,0.3333333333333333,4,OC,0.5396671666666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00130_R_UL.jpg,Normal,SMITA00130,data/processed/train/Normal/SMITA00130_R_UL_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6053003333333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00166_R_RB.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_RB_jpg.png,12,4,0.3333333333333333,4,OPMD,0.64601675,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00170_R_LL.jpg,Normal,SMITA00170,data/processed/train/Normal/SMITA00170_R_LL_jpg.png,12,4,0.3333333333333333,4,OPMD,0.6755276666666669,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00265_R_RB.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_RB_jpeg.png,12,4,0.3333333333333333,4,OPMD,0.60010675,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00300_R_LL.jpeg,Normal,SMITA00300,data/processed/train/Normal/SMITA00300_R_LL_jpeg.png,12,4,0.3333333333333333,4,OC,0.6257429999999999,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00157_R_RB.jpeg,OPMD,SMITA00157,data/processed/train/OPMD/SMITA00157_R_RB_jpeg.png,12,4,0.3333333333333333,4,Normal,0.5560355833333334,combined_softmax; combined_svm; hsv_svm; lab_svm
+SMITA00154_R_UL.jpg,Normal,SMITA00154,data/processed/val/Normal/SMITA00154_R_UL_jpg.png,12,4,0.3333333333333333,4,OPMD,0.5740536666666667,combined_softmax; combined_svm; hsv_softmax; hsv_svm
+SMITA00092_R_LB.jpg,Normal,SMITA00092,data/processed/train/Normal/SMITA00092_R_LB_jpg.png,24,7,0.2916666666666667,5,OPMD,0.5885140416666667,combined_softmax; hog_softmax; hog_svm; hsv_softmax; hsv_svm
+SMITA00117_R_LB.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_LB_jpeg.png,24,7,0.2916666666666667,4,OC,0.6075242083333333,combined_softmax; combined_svm; hog_softmax; hsv_softmax
+SMITA00117_R_VT.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_VT_jpeg.png,24,7,0.2916666666666667,4,OC,0.6449448750000001,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00302_R_LB.jpeg,Normal,SMITA00302,data/processed/train/Normal/SMITA00302_R_LB_jpeg.png,24,7,0.2916666666666667,5,OPMD,0.5569483333333333,combined_softmax; densenet121; hog_softmax; hog_svm; hsv_softmax
+9 - LB.jpg,Normal,P9,data/processed/test/Normal/9 - LB_jpg.png,24,6,0.25,4,OC,0.6434943750000001,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00012_R_LL.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_LL_jpg.png,24,6,0.25,4,OPMD,0.6226085833333334,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00149_R_VT.jpeg,Normal,SMITA00149,data/processed/test/Normal/SMITA00149_R_VT_jpeg.png,24,6,0.25,4,OC,0.637478125,combined_softmax; hsv_softmax; hsv_svm; lab_softmax
+SMITA00117_R_RB.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_RB_jpeg.png,24,6,0.25,4,OC,0.6716365416666666,combined_softmax; combined_svm; hsv_svm; lab_softmax
+SMITA00177_W_UA.jpg,Normal,SMITA00177,data/processed/train/Normal/SMITA00177_W_UA_jpg.png,24,6,0.25,5,OPMD,0.718464125,combined_softmax; combined_svm; hsv_softmax; hsv_svm; lab_softmax
+SMITA00264_R_UL.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_UL_jpeg.png,24,6,0.25,4,OC,0.6905320833333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00338_R_DT.jpeg,Normal,SMITA00338,data/processed/train/Normal/SMITA00338_R_DT_jpeg.png,24,6,0.25,3,OPMD,0.6541249166666666,combined_softmax; hog_softmax; hog_svm
+SMITA00185_W_VT.jpeg,Normal,SMITA00185,data/processed/val/Normal/SMITA00185_W_VT_jpeg.png,24,6,0.25,4,OPMD,0.6763824166666668,combined_softmax; combined_svm; hsv_softmax; hsv_svm
+SMITA00022_R_VT.jpg,Normal,SMITA00022,data/processed/test/Normal/SMITA00022_R_VT_jpg.png,12,3,0.25,3,OC,0.5994389999999999,densenet121; hog_softmax; hog_svm
+SMITA00045_R_UL.JPG,Normal,SMITA00045,data/processed/test/Normal/SMITA00045_R_UL_jpg.png,12,3,0.25,3,OPMD,0.6854585000000001,combined_softmax; hsv_softmax; hsv_svm
+SMITA00125_R_RB.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_RB_jpg.png,12,3,0.25,3,OPMD,0.651489,combined_softmax; combined_svm; hog_softmax
+SMITA00125_R_UL.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_UL_jpg.png,12,3,0.25,3,OPMD,0.7321494999999999,combined_softmax; hsv_svm; lab_softmax
+SMITA00143_R_LB.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_LB_jpeg.png,12,3,0.25,3,OPMD,0.63603725,combined_softmax; combined_svm; hog_softmax
+SMITA00143_R_LL.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_LL_jpeg.png,12,3,0.25,3,OC,0.7366236666666667,combined_softmax; combined_svm; hog_svm
+SMITA00159_R_LL.jpeg,Normal,SMITA00159,data/processed/test/Normal/SMITA00159_R_LL_jpeg.png,12,3,0.25,3,OPMD,0.6553573333333333,combined_svm; hog_softmax; hog_svm
+SMITA00162_R_LL.jpeg,Normal,SMITA00162,data/processed/test/Normal/SMITA00162_R_LL_jpeg.png,12,3,0.25,3,OPMD,0.70671925,combined_svm; hog_softmax; hog_svm
+SMITA00190_R_LB.jpeg,Normal,SMITA00190,data/processed/test/Normal/SMITA00190_R_LB_jpeg.png,12,3,0.25,3,OPMD,0.745777,hsv_softmax; hsv_svm; lab_softmax
+SMITA00190_R_RB.jpeg,Normal,SMITA00190,data/processed/test/Normal/SMITA00190_R_RB_jpeg.png,12,3,0.25,3,OC,0.6306406666666666,combined_softmax; combined_svm; hsv_svm
+SMITA00238_R_UL.jpg,Normal,SMITA00238,data/processed/test/Normal/SMITA00238_R_UL_jpg.png,12,3,0.25,3,OC,0.7405192500000001,combined_softmax; hog_softmax; hog_svm
+SMITA00286_R_LL.jpeg,Normal,SMITA00286,data/processed/test/Normal/SMITA00286_R_LL_jpeg.png,12,3,0.25,3,OPMD,0.7005585833333333,combined_softmax; combined_svm; hsv_svm
+SMITA00286_R_RB.jpeg,Normal,SMITA00286,data/processed/test/Normal/SMITA00286_R_RB_jpeg.png,12,3,0.25,3,OPMD,0.6643590833333334,combined_softmax; hog_softmax; hog_svm
+SMITA00322_R_LB.jpg,Normal,SMITA00322,data/processed/test/Normal/SMITA00322_R_LB_jpg.png,12,3,0.25,3,OC,0.6141619166666666,combined_softmax; combined_svm; hog_softmax
+SMITA00322_R_RB.jpg,Normal,SMITA00322,data/processed/test/Normal/SMITA00322_R_RB_jpg.png,12,3,0.25,3,OPMD,0.6618678333333334,combined_softmax; hog_softmax; hog_svm
+SMITA00324_R_DT.jpg,Normal,SMITA00324,data/processed/test/Normal/SMITA00324_R_DT_jpg.png,12,3,0.25,3,OPMD,0.69429425,combined_softmax; combined_svm; hog_softmax
+SMITA00002_W_VT.jpeg,Normal,SMITA00002,data/processed/train/Normal/SMITA00002_W_VT_jpeg.png,12,3,0.25,3,OPMD,0.7246022499999999,combined_softmax; combined_svm; hog_softmax
+SMITA00014_W_VT.jpeg,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_W_VT_jpeg.png,12,3,0.25,3,OPMD,0.6802193333333334,combined_softmax; hog_softmax; hog_svm
+SMITA00017_R_LB.JPG,Normal,SMITA00017,data/processed/train/Normal/SMITA00017_R_LB_jpg.png,12,3,0.25,3,OPMD,0.6859863333333333,combined_softmax; hog_softmax; hog_svm
+SMITA00072_R_UL.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_UL_jpeg.png,12,3,0.25,3,OC,0.65649325,combined_softmax; combined_svm; lab_softmax
+SMITA00073_R_VT.jpg,Normal,SMITA00073,data/processed/train/Normal/SMITA00073_R_VT_jpg.png,12,3,0.25,3,OPMD,0.7107770000000001,efficientnet_b4; hog_svm; lab_softmax
+SMITA00144_R_VT.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_VT_jpg.png,12,3,0.25,3,OC,0.6192939166666667,combined_softmax; combined_svm; hog_softmax
+SMITA00145_R_UL.jpg,Normal,SMITA00145,data/processed/train/Normal/SMITA00145_R_UL_jpg.png,12,3,0.25,3,OPMD,0.7174526666666666,combined_softmax; hog_softmax; hog_svm
+SMITA00192_R_DT.jpg,Normal,SMITA00192,data/processed/train/Normal/SMITA00192_R_DT_jpg.png,12,3,0.25,3,OPMD,0.7623292500000001,combined_softmax; hog_softmax; hog_svm
+SMITA00253_R_UL.jpg,Normal,SMITA00253,data/processed/train/Normal/SMITA00253_R_UL_jpg.png,12,3,0.25,3,OPMD,0.61688375,combined_softmax; combined_svm; hog_softmax
+SMITA00288_R_UL.jpg,Normal,SMITA00288,data/processed/train/Normal/SMITA00288_R_UL_jpg.png,12,3,0.25,3,OC,0.6854333333333334,combined_softmax; hog_svm; lab_softmax
+SMITA00306_R_UA.jpg,Normal,SMITA00306,data/processed/train/Normal/SMITA00306_R_UA_jpg.png,12,3,0.25,3,OC,0.74119875,combined_softmax; hog_softmax; hog_svm
+SMITA00311_R__UL.jpg,Normal,SMITA00311,data/processed/train/Normal/SMITA00311_R__UL_jpg.png,12,3,0.25,3,OPMD,0.6955645833333334,combined_softmax; combined_svm; hog_svm
+SMITA00220_W_LL2.jpeg,Normal,SMITA00220,data/processed/val/Normal/SMITA00220_W_LL2_jpeg.png,12,3,0.25,3,OPMD,0.6817996666666667,convnext_tiny; hog_softmax; hog_svm
+SMITA00346_R_DT.jpeg,Normal,SMITA00346,data/processed/val/Normal/SMITA00346_R_DT_jpeg.png,12,3,0.25,3,OPMD,0.7190795,combined_svm; hog_softmax; hog_svm
+SMITA00346_R_RB.jpeg,Normal,SMITA00346,data/processed/val/Normal/SMITA00346_R_RB_jpeg.png,12,3,0.25,3,OPMD,0.7015093333333334,combined_softmax; hog_softmax; hog_svm
+SMITA00020_R_VT.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_VT_jpg.png,12,3,0.25,3,OC,0.65249225,combined_softmax; combined_svm; lab_softmax
+SMITA000234_R_LB.jpeg,Normal,SMITA00234,data/processed/train/Normal/SMITA000234_R_LB_jpeg.png,12,3,0.25,3,OPMD,0.6675995,convnext_tiny; densenet121; efficientnet_b4
+SMITA000234_R_RB.jpeg,Normal,SMITA00234,data/processed/train/Normal/SMITA000234_R_RB_jpeg.png,12,3,0.25,3,OPMD,0.6365847499999999,combined_softmax; hog_softmax; hog_svm
+SMITA00034_R_DT.JPG,Normal,SMITA00034,data/processed/train/Normal/SMITA00034_R_DT_jpg.png,12,3,0.25,3,OC,0.6944483333333333,combined_softmax; combined_svm; lab_softmax
+SMITA00055_R_LB.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_LB_jpg.png,12,3,0.25,3,OPMD,0.6420536666666666,combined_svm; hsv_softmax; hsv_svm
+SMITA00055_R_UA.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_UA_jpg.png,12,3,0.25,3,OPMD,0.72982275,combined_svm; hog_softmax; hog_svm
+SMITA00060_R_LL.jpeg,Normal,SMITA00060,data/processed/train/Normal/SMITA00060_R_LL_jpeg.png,12,3,0.25,3,OPMD,0.6648649999999999,combined_softmax; combined_svm; lab_softmax
+SMITA00067_R_VT.jpeg,Normal,SMITA00067,data/processed/train/Normal/SMITA00067_R_VT_jpeg.png,12,3,0.25,3,OC,0.626281,combined_softmax; combined_svm; hog_softmax
+SMITA00074_R_LA.jpeg,Normal,SMITA00074,data/processed/train/Normal/SMITA00074_R_LA_jpeg.png,12,3,0.25,3,OC,0.71778625,combined_softmax; hog_softmax; hog_svm
+SMITA00115_R_LL.jpeg,Normal,SMITA00115,data/processed/train/Normal/SMITA00115_R_LL_jpeg.png,12,3,0.25,3,OC,0.73810275,combined_svm; hog_softmax; hog_svm
+SMITA00115_R_RB.jpeg,Normal,SMITA00115,data/processed/train/Normal/SMITA00115_R_RB_jpeg.png,12,3,0.25,3,OPMD,0.6803835833333335,combined_softmax; hog_softmax; hog_svm
+SMITA00166_R_LL.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_LL_jpg.png,12,3,0.25,3,OPMD,0.7533009166666668,combined_softmax; hog_softmax; hog_svm
+SMITA00170_R_UA.jpg,Normal,SMITA00170,data/processed/train/Normal/SMITA00170_R_UA_jpg.png,12,3,0.25,3,OC,0.7345995833333333,combined_softmax; combined_svm; hog_softmax
+SMITA00202_R_LB.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_LB_jpg.png,12,3,0.25,3,OPMD,0.6356958333333332,combined_softmax; combined_svm; hog_softmax
+SMITA00300_R_LB.jpeg,Normal,SMITA00300,data/processed/train/Normal/SMITA00300_R_LB_jpeg.png,12,3,0.25,3,OPMD,0.6126261666666666,combined_softmax; hog_softmax; hog_svm
+SMITA00204_R_DT.jpg,Normal,SMITA00204,data/processed/val/Normal/SMITA00204_R_DT_jpg.png,12,3,0.25,3,OPMD,0.66631975,combined_softmax; combined_svm; hog_softmax
+SMITA00204_R_RB.jpg,Normal,SMITA00204,data/processed/val/Normal/SMITA00204_R_RB_jpg.png,12,3,0.25,3,OC,0.6488870833333333,combined_softmax; hog_softmax; hsv_softmax
+SMITA00207_R_LL.jpg,Normal,SMITA00207,data/processed/val/Normal/SMITA00207_R_LL_jpg.png,12,3,0.25,3,OC,0.6884565,combined_softmax; hog_softmax; hog_svm
+SMITA00012_R_LB.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_LB_jpg.png,24,5,0.20833333333333334,4,OPMD,0.6216132083333333,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00149_R_LA.jpeg,Normal,SMITA00149,data/processed/test/Normal/SMITA00149_R_LA_jpeg.png,24,5,0.20833333333333334,4,OPMD,0.6969065,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00186_W_UA.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_UA_jpg.png,24,5,0.20833333333333334,4,OC,0.6792654166666666,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00302_R_LA.jpeg,Normal,SMITA00302,data/processed/train/Normal/SMITA00302_R_LA_jpeg.png,24,5,0.20833333333333334,4,OPMD,0.6536860416666667,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00304_R_RB.jpeg,Normal,SMITA00304,data/processed/val/Normal/SMITA00304_R_RB_jpeg.png,24,5,0.20833333333333334,3,OPMD,0.7375420416666666,efficientnet_b4; hog_softmax; hog_svm
+SMITA00304_R_VT.jpeg,Normal,SMITA00304,data/processed/val/Normal/SMITA00304_R_VT_jpeg.png,24,5,0.20833333333333334,5,OPMD,0.6509002083333334,convnext_tiny; hog_softmax; hsv_softmax; hsv_svm; lab_softmax
+9 - RB.jpg,Normal,P9,data/processed/test/Normal/9 - RB_jpg.png,24,4,0.16666666666666666,4,OC,0.7688237499999998,combined_softmax; combined_svm; hog_softmax; hog_svm
+SMITA00264_R_RB.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_RB_jpeg.png,24,4,0.16666666666666666,3,OPMD,0.7402717916666667,combined_softmax; hog_softmax; hog_svm
+SMITA00302_R_RB.jpeg,Normal,SMITA00302,data/processed/train/Normal/SMITA00302_R_RB_jpeg.png,24,4,0.16666666666666666,4,OC,0.6766092916666667,densenet121; hog_softmax; hog_svm; oralcnn_s
+SMITA00177_W_LB.jpg,OPMD,SMITA00177,data/processed/train/OPMD/SMITA00177_W_LB_jpg.png,24,4,0.16666666666666666,2,Normal,0.7499713333333333,lab_softmax; lab_svm
+SMITA00304_R_LL.jpeg,Normal,SMITA00304,data/processed/val/Normal/SMITA00304_R_LL_jpeg.png,24,4,0.16666666666666666,2,OPMD,0.7091448750000001,convnext_tiny; hog_softmax
+SMITA00015_R_LB.JPG,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_R_LB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6302759166666666,hog_softmax; hog_svm
+SMITA00015_R_LL.JPG,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_R_LL_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8041485000000002,hog_softmax; hog_svm
+SMITA00015_R_RB.JPG,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.6331530833333333,combined_softmax; combined_svm
+SMITA00106_R_RB.jpeg,Normal,SMITA00106,data/processed/test/Normal/SMITA00106_R_RB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7390388333333334,combined_softmax; combined_svm
+SMITA00109_R_RB.jpg,Normal,SMITA00109,data/processed/test/Normal/SMITA00109_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.77462525,hog_softmax; hog_svm
+SMITA00109_R_UL.jpg,Normal,SMITA00109,data/processed/test/Normal/SMITA00109_R_UL_jpg.png,12,2,0.16666666666666666,2,OC,0.8290805833333333,combined_softmax; hog_svm
+SMITA00113_R_DT.jpeg,Normal,SMITA00113,data/processed/test/Normal/SMITA00113_R_DT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.8239288333333333,hsv_softmax; hsv_svm
+SMITA00125_R_DT.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8223804166666665,hsv_softmax; hsv_svm
+SMITA00125_R_LL.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_LL_jpg.png,12,2,0.16666666666666666,2,OC,0.7077180833333333,combined_softmax; hog_svm
+SMITA00125_R_VT.jpg,Normal,SMITA00125,data/processed/test/Normal/SMITA00125_R_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.7733413333333335,hog_softmax; hog_svm
+SMITA00133_R_LL.jpg,Normal,SMITA00133,data/processed/test/Normal/SMITA00133_R_LL_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7478815833333333,combined_softmax; combined_svm
+SMITA00142_R_RB.jpg,Normal,SMITA00142,data/processed/test/Normal/SMITA00142_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.6993983333333333,convnext_tiny; hog_softmax
+SMITA00143_R_RB.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_RB_jpeg.png,12,2,0.16666666666666666,2,OC,0.6930310000000001,combined_softmax; combined_svm
+SMITA00148_R_UA.jpeg,Normal,SMITA00148,data/processed/test/Normal/SMITA00148_R_UA_jpeg.png,12,2,0.16666666666666666,2,OC,0.7569945000000002,hsv_softmax; hsv_svm
+SMITA00148_R_UL.jpeg,Normal,SMITA00148,data/processed/test/Normal/SMITA00148_R_UL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7635155833333335,combined_softmax; hog_svm
+SMITA00158_R_VT.jpeg,Normal,SMITA00158,data/processed/test/Normal/SMITA00158_R_VT_jpeg.png,12,2,0.16666666666666666,2,OC,0.7129625833333333,combined_softmax; hog_svm
+SMITA00159_R_VT.jpeg,Normal,SMITA00159,data/processed/test/Normal/SMITA00159_R_VT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7856232500000001,hog_softmax; hog_svm
+SMITA00190_R_LA.jpeg,Normal,SMITA00190,data/processed/test/Normal/SMITA00190_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.7293950833333334,combined_softmax; hsv_svm
+SMITA00190_R_LL.jpeg,Normal,SMITA00190,data/processed/test/Normal/SMITA00190_R_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7431729166666668,hog_softmax; hog_svm
+SMITA00218_W_RB.jpeg,Normal,SMITA00218,data/processed/test/Normal/SMITA00218_W_RB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7171697499999999,combined_softmax; hog_softmax
+SMITA00238_R_LA.jpg,Normal,SMITA00238,data/processed/test/Normal/SMITA00238_R_LA_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7428978333333335,combined_svm; hog_svm
+SMITA00245_R_LL.jpg,Normal,SMITA00245,data/processed/test/Normal/SMITA00245_R_LL_jpg.png,12,2,0.16666666666666666,2,OC,0.8120355833333334,combined_softmax; hog_svm
+SMITA00275_W_VT.jpg,Normal,SMITA00275,data/processed/test/Normal/SMITA00275_W_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.7510625833333333,hog_softmax; hog_svm
+SMITA00286_R_VT.jpeg,Normal,SMITA00286,data/processed/test/Normal/SMITA00286_R_VT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.72489825,hog_softmax; hog_svm
+SMITA00295_R_LA.jpeg,Normal,SMITA00295,data/processed/test/Normal/SMITA00295_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.7473332500000001,hog_softmax; hog_svm
+SMITA00295_R_VT.jpeg,Normal,SMITA00295,data/processed/test/Normal/SMITA00295_R_VT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.8116690000000001,hog_softmax; hog_svm
+SMITA00310_R_DT.jpg,Normal,SMITA00310,data/processed/test/Normal/SMITA00310_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6973701666666665,hsv_softmax; hsv_svm
+SMITA00316_R_RB.jpg,Normal,SMITA00316,data/processed/test/Normal/SMITA00316_R_RB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7542515833333332,hog_softmax; hog_svm
+SMITA00317_R_LA.jpg,Normal,SMITA00317,data/processed/test/Normal/SMITA00317_R_LA_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6863530000000001,hog_softmax; hog_svm
+SMITA00322_R_LL.jpg,Normal,SMITA00322,data/processed/test/Normal/SMITA00322_R_LL_jpg.png,12,2,0.16666666666666666,2,OC,0.7587373333333334,combined_softmax; hog_svm
+SMITA00324_R_RB.jpg,Normal,SMITA00324,data/processed/test/Normal/SMITA00324_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.7345049166666667,combined_svm; oralcnn_s
+SMITA00002_W_LA.jpeg,Normal,SMITA00002,data/processed/train/Normal/SMITA00002_W_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.6665535000000001,combined_svm; lab_softmax
+SMITA00014_R_RB.JPG,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_R_RB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.74382225,combined_softmax; hog_softmax
+SMITA00014_W_DT.jpeg,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_W_DT_jpeg.png,12,2,0.16666666666666666,2,OC,0.7541198333333333,combined_softmax; lab_softmax
+SMITA00014_W_LL.jpeg,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_W_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7939321666666667,combined_softmax; combined_svm
+SMITA000230_R_LB.jpeg,Normal,SMITA00230,data/processed/train/Normal/SMITA000230_R_LB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.6900794166666667,hog_softmax; hog_svm
+SMITA000230_R_RB.jpeg,Normal,SMITA00230,data/processed/train/Normal/SMITA000230_R_RB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7191240833333334,hsv_softmax; hsv_svm
+SMITA00065_R_LB.jpeg,Normal,SMITA00065,data/processed/train/Normal/SMITA00065_R_LB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.6962486666666666,combined_softmax; combined_svm
+SMITA00065_R_LL.jpeg,Normal,SMITA00065,data/processed/train/Normal/SMITA00065_R_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7340585833333333,hsv_softmax; hsv_svm
+SMITA00065_R_UA.jpeg,Normal,SMITA00065,data/processed/train/Normal/SMITA00065_R_UA_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7498947499999998,hog_softmax; hog_svm
+SMITA00072_R_RB.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_RB_jpeg.png,12,2,0.16666666666666666,2,OC,0.6605940833333334,combined_softmax; combined_svm
+SMITA00073_R_DT.jpg,Normal,SMITA00073,data/processed/train/Normal/SMITA00073_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7644135833333333,hsv_softmax; hsv_svm
+SMITA00104_R_LA.jpeg,Normal,SMITA00104,data/processed/train/Normal/SMITA00104_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.7166650833333333,combined_softmax; combined_svm
+SMITA00144_R_UA.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_UA_jpg.png,12,2,0.16666666666666666,2,OC,0.7870006666666668,hog_softmax; hog_svm
+SMITA00145_R_DT.jpg,Normal,SMITA00145,data/processed/train/Normal/SMITA00145_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8472265000000001,hog_softmax; hog_svm
+SMITA00145_R_LB.jpg,Normal,SMITA00145,data/processed/train/Normal/SMITA00145_R_LB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7052645833333333,combined_svm; hog_svm
+SMITA00146_R_DT.jpeg,Normal,SMITA00146,data/processed/train/Normal/SMITA00146_R_DT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7893673333333334,hog_softmax; hog_svm
+SMITA00146_R_UL.jpeg,Normal,SMITA00146,data/processed/train/Normal/SMITA00146_R_UL_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7047188333333333,combined_softmax; combined_svm
+SMITA00171_R_DT.jpeg,Normal,SMITA00171,data/processed/train/Normal/SMITA00171_R_DT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7673489166666666,hsv_softmax; hsv_svm
+SMITA00171_R_UL.jpeg,Normal,SMITA00171,data/processed/train/Normal/SMITA00171_R_UL_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.6270435833333333,combined_softmax; combined_svm
+SMITA00193_R_LB.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_LB_jpeg.png,12,2,0.16666666666666666,2,OC,0.7399989166666666,combined_softmax; hog_softmax
+SMITA00193_R_RB.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_RB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7696200000000001,hog_softmax; hog_svm
+SMITA00193_R_UA.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_UA_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.6965749166666667,combined_softmax; combined_svm
+SMITA00253_R_RB.jpg,Normal,SMITA00253,data/processed/train/Normal/SMITA00253_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.6955097499999999,combined_softmax; combined_svm
+SMITA00288_R_DT.jpg,Normal,SMITA00288,data/processed/train/Normal/SMITA00288_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7739776666666667,hsv_softmax; hsv_svm
+SMITA00292_R_UA.jpeg,Normal,SMITA00292,data/processed/train/Normal/SMITA00292_R_UA_jpeg.png,12,2,0.16666666666666666,2,OC,0.744761,combined_softmax; hog_softmax
+SMITA00311_R_DT.jpg,Normal,SMITA00311,data/processed/train/Normal/SMITA00311_R_DT_jpg.png,12,2,0.16666666666666666,2,OC,0.7777512500000001,combined_softmax; hog_svm
+SMITA00313_R_DT.jpg,Normal,SMITA00313,data/processed/train/Normal/SMITA00313_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8037575833333334,lab_softmax; lab_svm
+SMITA00313_R_LA.jpg,Normal,SMITA00313,data/processed/train/Normal/SMITA00313_R_LA_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7295218333333334,combined_softmax; hog_softmax
+SMITA00313_R_LB.jpg,Normal,SMITA00313,data/processed/train/Normal/SMITA00313_R_LB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6975495833333333,hog_softmax; hog_svm
+SMITA00323_R_DT.jpg,Normal,SMITA00323,data/processed/train/Normal/SMITA00323_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.802441,hog_softmax; hog_svm
+SMITA00323_R_RB.jpg,Normal,SMITA00323,data/processed/train/Normal/SMITA00323_R_RB_jpg.png,12,2,0.16666666666666666,2,OC,0.7966934166666667,hog_softmax; hog_svm
+7 - DT.jpg,Normal,P7,data/processed/val/Normal/7 - DT_jpg.png,12,2,0.16666666666666666,2,OC,0.6782764166666667,combined_softmax; hsv_svm
+SMITA00229_R_LB.jpg,Normal,SMITA00229,data/processed/val/Normal/SMITA00229_R_LB_jpg.png,12,2,0.16666666666666666,2,OC,0.7753800833333333,hog_softmax; hog_svm
+SMITA00346_R_LB.jpeg,Normal,SMITA00346,data/processed/val/Normal/SMITA00346_R_LB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7223635,hog_softmax; hog_svm
+SMITA00346_R_UA.jpeg,Normal,SMITA00346,data/processed/val/Normal/SMITA00346_R_UA_jpeg.png,12,2,0.16666666666666666,2,OC,0.76178325,combined_softmax; combined_svm
+SMITA00346_R_VT.jpeg,Normal,SMITA00346,data/processed/val/Normal/SMITA00346_R_VT_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.691408,combined_softmax; hog_svm
+SMITA00020_R_LA.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.78124525,hog_softmax; hog_svm
+SMITA00020_R_RB.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_RB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6934886666666668,hog_softmax; hog_svm
+SMITA00020_R_UA.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_UA_jpg.png,12,2,0.16666666666666666,2,OPMD,0.71851875,combined_svm; hog_softmax
+SMITA000234_R_DT.jpeg,Normal,SMITA00234,data/processed/train/Normal/SMITA000234_R_DT_jpeg.png,12,2,0.16666666666666666,2,OC,0.7686224166666666,combined_softmax; hog_softmax
+SMITA000234_R_LL.jpeg,Normal,SMITA00234,data/processed/train/Normal/SMITA000234_R_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.6661773333333333,hog_softmax; hog_svm
+SMITA000254_R_LB.jpeg,Normal,SMITA00254,data/processed/train/Normal/SMITA000254_R_LB_jpeg.png,12,2,0.16666666666666666,2,OC,0.7642359166666668,combined_softmax; combined_svm
+SMITA000254_R_RB.jpeg,Normal,SMITA00254,data/processed/train/Normal/SMITA000254_R_RB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.73517025,hog_softmax; hog_svm
+SMITA000256_R_LA.jpeg,Normal,SMITA00256,data/processed/train/Normal/SMITA000256_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.78073125,hog_softmax; hog_svm
+SMITA000256_R_LB.jpeg,Normal,SMITA00256,data/processed/train/Normal/SMITA000256_R_LB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7840520000000001,combined_softmax; hog_softmax
+SMITA000256_R_UL.jpeg,Normal,SMITA00256,data/processed/train/Normal/SMITA000256_R_UL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7995510833333334,hog_softmax; hog_svm
+SMITA00034_R_UL.JPG,Normal,SMITA00034,data/processed/train/Normal/SMITA00034_R_UL_jpg.png,12,2,0.16666666666666666,2,OC,0.7601555833333333,hog_softmax; hog_svm
+SMITA00034_R_VT.JPG,Normal,SMITA00034,data/processed/train/Normal/SMITA00034_R_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.6579238333333334,combined_softmax; combined_svm
+SMITA00055_R_UL.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_UL_jpg.png,12,2,0.16666666666666666,2,OC,0.76869025,combined_svm; hog_softmax
+SMITA00067_R_LA.jpeg,Normal,SMITA00067,data/processed/train/Normal/SMITA00067_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.7778349166666668,hog_softmax; hog_svm
+SMITA00090_R_LB.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_LB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.6554565833333333,convnext_tiny; hsv_softmax
+SMITA00090_R_LL.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_LL_jpg.png,12,2,0.16666666666666666,2,OC,0.8209483333333333,combined_svm; hog_svm
+SMITA00090_R_UA.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_UA_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7633255,hog_softmax; hog_svm
+SMITA00166_R_LA.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.7944778333333334,combined_softmax; hog_softmax
+SMITA00170_R_LA.jpg,Normal,SMITA00170,data/processed/train/Normal/SMITA00170_R_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.7473816666666666,hog_softmax; hog_svm
+SMITA00170_R_VT.jpg,Normal,SMITA00170,data/processed/train/Normal/SMITA00170_R_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.7689448333333334,hog_softmax; hog_svm
+SMITA00176_W_LA.jpg,Normal,SMITA00176,data/processed/train/Normal/SMITA00176_W_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.7370921666666667,hog_softmax; hog_svm
+SMITA00189_W_DT.jpg,Normal,SMITA00189,data/processed/train/Normal/SMITA00189_W_DT_jpg.png,12,2,0.16666666666666666,2,OC,0.7916871666666668,combined_softmax; hog_softmax
+SMITA00189_W_VT.jpg,Normal,SMITA00189,data/processed/train/Normal/SMITA00189_W_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.76735875,hog_softmax; hog_svm
+SMITA00202_R_DT.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7690215833333333,hog_softmax; hog_svm
+SMITA00202_R_LA.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.8012173333333333,hog_softmax; hog_svm
+SMITA00202_R_LL.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_LL_jpg.png,12,2,0.16666666666666666,2,OC,0.7860495,hog_softmax; hog_svm
+SMITA00202_R_RB.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_RB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8373198333333334,hog_softmax; hog_svm
+SMITA00246_R_LL.jpg,Normal,SMITA00246,data/processed/train/Normal/SMITA00246_R_LL_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7530054166666668,hog_softmax; hog_svm
+SMITA00246_R_RB.jpg,Normal,SMITA00246,data/processed/train/Normal/SMITA00246_R_RB_jpg.png,12,2,0.16666666666666666,2,OPMD,0.7265794166666666,hog_softmax; hog_svm
+SMITA00265_R_LB.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_LB_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.6513978333333333,combined_softmax; combined_svm
+SMITA00265_R_LL.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.7677395000000001,hog_softmax; hog_svm
+SMITA00273_W_DT.jpg,Normal,SMITA00273,data/processed/train/Normal/SMITA00273_W_DT_jpg.png,12,2,0.16666666666666666,2,OPMD,0.8269308333333333,hsv_softmax; hsv_svm
+SMITA00300_R_UA.jpeg,Normal,SMITA00300,data/processed/train/Normal/SMITA00300_R_UA_jpeg.png,12,2,0.16666666666666666,2,OPMD,0.7487607499999999,combined_softmax; combined_svm
+SMITA00315_R_LA.jpg,Normal,SMITA00315,data/processed/train/Normal/SMITA00315_R_LA_jpg.png,12,2,0.16666666666666666,2,OC,0.7649100833333334,combined_softmax; hog_softmax
+SMITA00114_R_LA.jpeg,Normal,SMITA00114,data/processed/val/Normal/SMITA00114_R_LA_jpeg.png,12,2,0.16666666666666666,2,OC,0.67629475,hog_softmax; hog_svm
+SMITA00114_R_LL.jpeg,Normal,SMITA00114,data/processed/val/Normal/SMITA00114_R_LL_jpeg.png,12,2,0.16666666666666666,2,OC,0.8120448333333333,hog_softmax; hog_svm
+SMITA00154_R_VT.jpg,Normal,SMITA00154,data/processed/val/Normal/SMITA00154_R_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.7755144166666668,combined_svm; hog_softmax
+SMITA00204_R_VT.jpg,Normal,SMITA00204,data/processed/val/Normal/SMITA00204_R_VT_jpg.png,12,2,0.16666666666666666,2,OC,0.7176680833333333,hog_softmax; hog_svm
+SMITA00207_R-UL.jpg,Normal,SMITA00207,data/processed/val/Normal/SMITA00207_R-UL_jpg.png,12,2,0.16666666666666666,2,OC,0.7762823333333332,hog_softmax; hog_svm
+9 - DT.jpg,Normal,P9,data/processed/test/Normal/9 - DT_jpg.png,24,3,0.125,2,OPMD,0.7933857916666666,hsv_softmax; hsv_svm
+9 - UL.jpg,Normal,P9,data/processed/test/Normal/9 - UL_jpg.png,24,3,0.125,2,OPMD,0.7750970833333333,combined_svm; hog_svm
+SMITA00012_W_LA.jpeg,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_W_LA_jpeg.png,24,3,0.125,2,OPMD,0.7247958749999999,combined_softmax; combined_svm
+SMITA00110_R_LB.jpeg,Normal,SMITA00110,data/processed/test/Normal/SMITA00110_R_LB_jpeg.png,24,3,0.125,2,OC,0.8090148749999999,hog_softmax; hog_svm
+SMITA00110_R_VT.jpeg,Normal,SMITA00110,data/processed/test/Normal/SMITA00110_R_VT_jpeg.png,24,3,0.125,2,OC,0.8102763333333334,hog_softmax; lab_softmax
+SMITA00149_R_LL.jpeg,Normal,SMITA00149,data/processed/test/Normal/SMITA00149_R_LL_jpeg.png,24,3,0.125,3,OPMD,0.7405220833333334,combined_softmax; hog_softmax; hog_svm
+SMITA00276_W_VT.jpg,Normal,SMITA00276,data/processed/test/Normal/SMITA00276_W_VT_jpg.png,24,3,0.125,3,OC,0.8007839166666667,combined_svm; hog_softmax; hog_svm
+SMITA00186_W_DT.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_DT_jpg.png,24,3,0.125,2,OPMD,0.7894849166666665,hog_softmax; hog_svm
+SMITA00186_W_LB.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_LB_jpg.png,24,3,0.125,3,OPMD,0.7146366666666667,combined_softmax; hog_softmax; hog_svm
+SMITA00264_R_VT.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_VT_jpeg.png,24,3,0.125,3,OC,0.7674145416666667,combined_softmax; combined_svm; hog_softmax
+SMITA00185_W_LB.jpeg,OPMD,SMITA00185,data/processed/val/OPMD/SMITA00185_W_LB_jpeg.png,24,3,0.125,2,Normal,0.7887525833333333,hog_svm; lab_svm
+SMITA00012_R_VT.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_VT_jpg.png,24,2,0.08333333333333333,2,OC,0.8111269166666667,combined_softmax; hog_softmax
+SMITA00012_W_UA.jpeg,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_W_UA_jpeg.png,24,2,0.08333333333333333,2,OC,0.75349875,hog_softmax; hog_svm
+SMITA00044_R_LA.JPG,Normal,SMITA00044,data/processed/test/Normal/SMITA00044_R_LA_jpg.png,24,2,0.08333333333333333,2,OC,0.822995375,hog_softmax; hog_svm
+SMITA00044_R_LB.JPG,Normal,SMITA00044,data/processed/test/Normal/SMITA00044_R_LB_jpg.png,24,2,0.08333333333333333,2,OC,0.8057136666666667,hog_softmax; hog_svm
+SMITA00184_W_UL.jpg,Normal,SMITA00184,data/processed/test/Normal/SMITA00184_W_UL_jpg.png,24,2,0.08333333333333333,2,OPMD,0.7927505416666666,hog_softmax; hog_svm
+SMITA00276_W_DT.jpg,Normal,SMITA00276,data/processed/test/Normal/SMITA00276_W_DT_jpg.png,24,2,0.08333333333333333,2,OC,0.80723475,combined_softmax; hog_softmax
+SMITA00092_R_LA.jpg,Normal,SMITA00092,data/processed/train/Normal/SMITA00092_R_LA_jpg.png,24,2,0.08333333333333333,2,OC,0.8374269583333334,hog_softmax; hog_svm
+SMITA00117_R_DT.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_DT_jpeg.png,24,2,0.08333333333333333,2,OPMD,0.8253764583333334,hog_softmax; hog_svm
+SMITA00177_W_LL.jpg,Normal,SMITA00177,data/processed/train/Normal/SMITA00177_W_LL_jpg.png,24,2,0.08333333333333333,2,OPMD,0.7735361666666667,hog_softmax; hog_svm
+SMITA00186_W_LA.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_LA_jpg.png,24,2,0.08333333333333333,2,OC,0.8338847083333333,combined_softmax; hog_softmax
+SMITA00186_W_LL.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_LL_jpg.png,24,2,0.08333333333333333,2,OC,0.8346757083333333,hog_softmax; hog_svm
+SMITA00186_W_VT.jpg,Normal,SMITA00186,data/processed/train/Normal/SMITA00186_W_VT_jpg.png,24,2,0.08333333333333333,2,OPMD,0.8084065833333334,combined_svm; hog_svm
+SMITA00338_R_LA.jpeg,Normal,SMITA00338,data/processed/train/Normal/SMITA00338_R_LA_jpeg.png,24,2,0.08333333333333333,2,OPMD,0.7608227916666666,hsv_softmax; hsv_svm
+SMITA00338_R_LB.jpeg,Normal,SMITA00338,data/processed/train/Normal/SMITA00338_R_LB_jpeg.png,24,2,0.08333333333333333,2,OPMD,0.7540799583333332,hog_softmax; hog_svm
+SMITA00338_R_UA.jpeg,Normal,SMITA00338,data/processed/train/Normal/SMITA00338_R_UA_jpeg.png,24,2,0.08333333333333333,2,OPMD,0.7347595,combined_softmax; combined_svm
+SMITA00304_R_DT.jpeg,Normal,SMITA00304,data/processed/val/Normal/SMITA00304_R_DT_jpeg.png,24,2,0.08333333333333333,2,OPMD,0.8511715416666666,hog_softmax; hog_svm
+SMITA00304_R_UA.jpeg,Normal,SMITA00304,data/processed/val/Normal/SMITA00304_R_UA_jpeg.png,24,2,0.08333333333333333,2,OC,0.6945121666666667,combined_svm; hog_svm
+SMITA00015_W_LA.jpeg,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_W_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7781158333333332,hog_svm
+SMITA00015_W_LB.jpeg,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_W_LB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.691589,hog_softmax
+SMITA00015_W_VT.jpeg,Normal,SMITA00015,data/processed/test/Normal/SMITA00015_W_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.7704902499999999,combined_svm
+SMITA00019_W_LL.jpg,Normal,SMITA00019,data/processed/test/Normal/SMITA00019_W_LL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8130741666666665,combined_softmax
+SMITA00022_R_LA.jpg,Normal,SMITA00022,data/processed/test/Normal/SMITA00022_R_LA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8219350000000002,lab_softmax
+SMITA00022_R_UL.jpg,Normal,SMITA00022,data/processed/test/Normal/SMITA00022_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.7406456666666665,hog_svm
+SMITA000243_R_RB.jpeg,Normal,SMITA00243,data/processed/test/Normal/SMITA000243_R_RB_jpeg.png,12,1,0.08333333333333333,1,OC,0.7400585833333334,combined_svm
+SMITA00050_R_VT.jpg,Normal,SMITA00050,data/processed/test/Normal/SMITA00050_R_VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.787054,combined_softmax
+SMITA00076_R_UL.jpeg,Normal,SMITA00076,data/processed/test/Normal/SMITA00076_R_UL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.845104,combined_softmax
+SMITA00106_R_VT.jpeg,Normal,SMITA00106,data/processed/test/Normal/SMITA00106_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.821603,lab_softmax
+SMITA00109_R_DT.jpg,Normal,SMITA00109,data/processed/test/Normal/SMITA00109_R_DT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7468695,combined_softmax
+SMITA00113_R_LA.jpeg,Normal,SMITA00113,data/processed/test/Normal/SMITA00113_R_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7318182499999999,combined_svm
+SMITA00113_R_VT.jpeg,Normal,SMITA00113,data/processed/test/Normal/SMITA00113_R_VT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7506696666666667,hog_softmax
+SMITA00143_R_LA.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.7757559166666667,combined_softmax
+SMITA00143_R_VT.jpeg,Normal,SMITA00143,data/processed/test/Normal/SMITA00143_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.7837655,hog_svm
+SMITA00148_R_LB.jpeg,Normal,SMITA00148,data/processed/test/Normal/SMITA00148_R_LB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7954820000000001,hog_svm
+SMITA00158_R_RB.jpeg,Normal,SMITA00158,data/processed/test/Normal/SMITA00158_R_RB_jpeg.png,12,1,0.08333333333333333,1,OC,0.71920075,combined_softmax
+SMITA00159_R_LB.jpeg,Normal,SMITA00159,data/processed/test/Normal/SMITA00159_R_LB_jpeg.png,12,1,0.08333333333333333,1,OC,0.7230055833333334,combined_softmax
+SMITA00159_R_RB.jpeg,Normal,SMITA00159,data/processed/test/Normal/SMITA00159_R_RB_jpeg.png,12,1,0.08333333333333333,1,OC,0.7795556666666666,combined_softmax
+SMITA00161_R_LL.jpg,Normal,SMITA00161,data/processed/test/Normal/SMITA00161_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.7721712499999999,combined_svm
+SMITA00161_R_UL.jpg,Normal,SMITA00161,data/processed/test/Normal/SMITA00161_R_UL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7788835,hog_svm
+SMITA00162_R_UL.jpeg,Normal,SMITA00162,data/processed/test/Normal/SMITA00162_R_UL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8077956666666665,hsv_softmax
+SMITA00162_R_VT.jpeg,Normal,SMITA00162,data/processed/test/Normal/SMITA00162_R_VT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8301584166666668,combined_softmax
+SMITA00179_W_UL.jpg,Normal,SMITA00179,data/processed/test/Normal/SMITA00179_W_UL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7924972499999999,combined_softmax
+SMITA00205_R_DT.jpeg,Normal,SMITA00205,data/processed/test/Normal/SMITA00205_R_DT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8069721666666667,combined_svm
+SMITA00205_R_LA.jpeg,Normal,SMITA00205,data/processed/test/Normal/SMITA00205_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.8276985833333333,hog_svm
+SMITA00205_R_UL.jpeg,Normal,SMITA00205,data/processed/test/Normal/SMITA00205_R_UL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7601532500000001,lab_softmax
+SMITA00218_W_LA.jpeg,Normal,SMITA00218,data/processed/test/Normal/SMITA00218_W_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8055784166666667,hog_svm
+SMITA00225_W_DT.jpeg,Normal,SMITA00225,data/processed/test/Normal/SMITA00225_W_DT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8326947499999999,combined_svm
+SMITA00245_R_UL.jpg,Normal,SMITA00245,data/processed/test/Normal/SMITA00245_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.8267848333333334,combined_softmax
+SMITA00275_W_DT.jpg,Normal,SMITA00275,data/processed/test/Normal/SMITA00275_W_DT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8747148333333333,hog_softmax
+SMITA00275_W_RB.jpg,Normal,SMITA00275,data/processed/test/Normal/SMITA00275_W_RB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.79655325,hog_softmax
+SMITA00295_R_LL.jpeg,Normal,SMITA00295,data/processed/test/Normal/SMITA00295_R_LL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8388433333333333,combined_svm
+SMITA00317_R_VT.jpg,Normal,SMITA00317,data/processed/test/Normal/SMITA00317_R_VT_jpg.png,12,1,0.08333333333333333,1,OC,0.7043575,hog_svm
+SMITA00322_R_UA.jpg,Normal,SMITA00322,data/processed/test/Normal/SMITA00322_R_UA_jpg.png,12,1,0.08333333333333333,1,OC,0.8795514999999999,combined_softmax
+SMITA00322_R_UL.jpg,Normal,SMITA00322,data/processed/test/Normal/SMITA00322_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.7928775,combined_softmax
+SMITA00324_R_LL.jpg,Normal,SMITA00324,data/processed/test/Normal/SMITA00324_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.8253796666666667,hog_svm
+SMITA00324_R_UL.jpg,Normal,SMITA00324,data/processed/test/Normal/SMITA00324_R_UL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7958634166666666,combined_softmax
+SMITA00022_R_RB.jpg,OPMD,SMITA00022,data/processed/test/OPMD/SMITA00022_R_RB_jpg.png,12,1,0.08333333333333333,1,Normal,0.7137380833333333,lab_svm
+SMITA00002_W_UL.jpeg,Normal,SMITA00002,data/processed/train/Normal/SMITA00002_W_UL_jpeg.png,12,1,0.08333333333333333,1,OC,0.8565545,convnext_tiny
+SMITA00014_R_DT.JPG,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_R_DT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8522075833333332,hog_svm
+SMITA00014_R_UA.JPG,Normal,SMITA00014,data/processed/train/Normal/SMITA00014_R_UA_jpg.png,12,1,0.08333333333333333,1,OC,0.8128333333333333,hog_svm
+SMITA000235_R_LA.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.8111944166666666,combined_svm
+SMITA000235_R_LB.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_LB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7527880833333334,hog_svm
+SMITA000235_R_LL.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_LL_jpeg.png,12,1,0.08333333333333333,1,OC,0.8611224166666668,hog_svm
+SMITA000235_R_UA.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_UA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7597697499999999,hog_svm
+SMITA000235_R_UL.jpeg,Normal,SMITA00235,data/processed/train/Normal/SMITA000235_R_UL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7835858333333333,combined_softmax
+SMITA00065_R_DT.jpeg,Normal,SMITA00065,data/processed/train/Normal/SMITA00065_R_DT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8383256666666666,hog_svm
+SMITA00072_R_LB.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_LB_jpeg.png,12,1,0.08333333333333333,1,OC,0.7834527499999999,combined_softmax
+SMITA00072_R_UA.jpeg,Normal,SMITA00072,data/processed/train/Normal/SMITA00072_R_UA_jpeg.png,12,1,0.08333333333333333,1,OC,0.7455306666666667,hog_softmax
+SMITA00073_R_UA.jpg,Normal,SMITA00073,data/processed/train/Normal/SMITA00073_R_UA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7589558333333334,hog_svm
+SMITA00104_R_DT.jpeg,Normal,SMITA00104,data/processed/train/Normal/SMITA00104_R_DT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8154965,hog_svm
+SMITA00104_R_RB.jpeg,Normal,SMITA00104,data/processed/train/Normal/SMITA00104_R_RB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7391028333333333,hog_softmax
+SMITA00136_R_RB.jpg,Normal,SMITA00136,data/processed/train/Normal/SMITA00136_R_RB_jpg.png,12,1,0.08333333333333333,1,OC,0.802687,hog_svm
+SMITA00144_R_DT.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.7070299999999999,combined_softmax
+SMITA00144_R_LA.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_LA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8257958333333333,hog_softmax
+SMITA00144_R_LB.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_LB_jpg.png,12,1,0.08333333333333333,1,OC,0.7898808333333335,combined_softmax
+SMITA00144_R_RB.jpg,Normal,SMITA00144,data/processed/train/Normal/SMITA00144_R_RB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8625824166666667,hog_svm
+SMITA00145_R_LA.jpg,Normal,SMITA00145,data/processed/train/Normal/SMITA00145_R_LA_jpg.png,12,1,0.08333333333333333,1,OC,0.7435563333333334,combined_svm
+SMITA00171_R_UA.jpeg,Normal,SMITA00171,data/processed/train/Normal/SMITA00171_R_UA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.71161275,combined_softmax
+SMITA00171_R_VT.jpeg,Normal,SMITA00171,data/processed/train/Normal/SMITA00171_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.7838438333333334,hog_svm
+SMITA00192_R_UL.jpg,Normal,SMITA00192,data/processed/train/Normal/SMITA00192_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.777183,combined_svm
+SMITA00193_R_DT.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_DT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8185879166666665,hog_svm
+SMITA00193_R_LA.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.82934775,hog_svm
+SMITA00193_R_VT.jpeg,Normal,SMITA00193,data/processed/train/Normal/SMITA00193_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8058724166666665,hog_svm
+SMITA00228_R_LA.jpg,Normal,SMITA00228,data/processed/train/Normal/SMITA00228_R_LA_jpg.png,12,1,0.08333333333333333,1,OC,0.8265512500000001,densenet121
+SMITA00228_R_LB.jpg,Normal,SMITA00228,data/processed/train/Normal/SMITA00228_R_LB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8557273333333333,convnext_tiny
+SMITA00228_R_UL.jpg,Normal,SMITA00228,data/processed/train/Normal/SMITA00228_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.8106889166666669,combined_softmax
+SMITA00253_R_DT.jpg,Normal,SMITA00253,data/processed/train/Normal/SMITA00253_R_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.8487040000000001,hog_softmax
+SMITA00253_R_VT.jpg,Normal,SMITA00253,data/processed/train/Normal/SMITA00253_R_VT_jpg.png,12,1,0.08333333333333333,1,OC,0.7725656666666666,hog_svm
+SMITA00288_R_LL.jpg,Normal,SMITA00288,data/processed/train/Normal/SMITA00288_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.8228692499999998,combined_softmax
+SMITA00288_R_RB.jpg,Normal,SMITA00288,data/processed/train/Normal/SMITA00288_R_RB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7829545833333335,lab_softmax
+SMITA00290_R_LL.jpeg,Normal,SMITA00290,data/processed/train/Normal/SMITA00290_R_LL_jpeg.png,12,1,0.08333333333333333,1,OC,0.8383290000000002,convnext_tiny
+SMITA00292_R_LA.jpeg,Normal,SMITA00292,data/processed/train/Normal/SMITA00292_R_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8434765000000001,lab_softmax
+SMITA00292_R_RB.jpeg,Normal,SMITA00292,data/processed/train/Normal/SMITA00292_R_RB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7149968333333333,combined_softmax
+SMITA00309_R_LL.jpg,Normal,SMITA00309,data/processed/train/Normal/SMITA00309_R_LL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.816833,hog_svm
+SMITA00323_R_UA.jpg,Normal,SMITA00323,data/processed/train/Normal/SMITA00323_R_UA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7605098333333332,hog_svm
+SMITA00004_W_VT.jpeg,Normal,SMITA00004,data/processed/val/Normal/SMITA00004_W_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8133056666666666,lab_softmax
+SMITA00107_R_LA.jpeg,Normal,SMITA00107,data/processed/val/Normal/SMITA00107_R_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.6697035833333334,combined_softmax
+SMITA00131_R_VT.jpg,Normal,SMITA00131,data/processed/val/Normal/SMITA00131_R_VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.83176225,hsv_softmax
+SMITA00220_W_DT.jpeg,Normal,SMITA00220,data/processed/val/Normal/SMITA00220_W_DT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8499116666666667,hog_svm
+SMITA00220_W_LL1.jpeg,Normal,SMITA00220,data/processed/val/Normal/SMITA00220_W_LL1_jpeg.png,12,1,0.08333333333333333,1,OC,0.7167035833333334,hog_svm
+SMITA00229_R_DT.jpg,Normal,SMITA00229,data/processed/val/Normal/SMITA00229_R_DT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.84008275,hog_svm
+SMITA00229_R_LL.jpg,Normal,SMITA00229,data/processed/val/Normal/SMITA00229_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.8241408333333333,hog_svm
+SMITA00291_R_UL.jpeg,Normal,SMITA00291,data/processed/val/Normal/SMITA00291_R_UL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.6902592499999999,efficientnet_b4
+SMITA00291_R_VT.jpeg,Normal,SMITA00291,data/processed/val/Normal/SMITA00291_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.7269769166666666,hog_svm
+SMITA00308_R_RB.jpg,Normal,SMITA00308,data/processed/val/Normal/SMITA00308_R_RB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7635670833333333,hog_svm
+SMITA00020_R_LB.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_LB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.74623975,combined_softmax
+SMITA00020_R_LL.JPG,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.8444573333333335,hog_softmax
+SMITA00020_W_DT.jpg,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_W_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.86820325,hog_softmax
+SMITA00020_W_LL.jpg,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_W_LL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.80666275,hog_svm
+SMITA00020_W_UL.jpg,Normal,SMITA00020,data/processed/train/Normal/SMITA00020_W_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.8478724999999999,hog_svm
+SMITA000254_R_LA.jpeg,Normal,SMITA00254,data/processed/train/Normal/SMITA000254_R_LA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.7674454166666669,hog_softmax
+SMITA000254_R_LL.jpeg,Normal,SMITA00254,data/processed/train/Normal/SMITA000254_R_LL_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8939447499999998,hog_softmax
+SMITA00031_R_LL.JPG,Normal,SMITA00031,data/processed/train/Normal/SMITA00031_R_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.7991904166666667,hog_svm
+SMITA00031_R_VT.JPG,Normal,SMITA00031,data/processed/train/Normal/SMITA00031_R_VT_jpg.png,12,1,0.08333333333333333,1,OC,0.7728337500000001,hog_softmax
+SMITA00034_R_LA.JPG,Normal,SMITA00034,data/processed/train/Normal/SMITA00034_R_LA_jpg.png,12,1,0.08333333333333333,1,OC,0.83814775,convnext_tiny
+SMITA00055_R_DT.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.8556908333333334,hog_softmax
+SMITA00055_R_LL.jpg,Normal,SMITA00055,data/processed/train/Normal/SMITA00055_R_LL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7176649166666667,hog_svm
+SMITA00067_R_DT.jpeg,Normal,SMITA00067,data/processed/train/Normal/SMITA00067_R_DT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.83156825,hog_softmax
+SMITA00067_R_LL.jpeg,Normal,SMITA00067,data/processed/train/Normal/SMITA00067_R_LL_jpeg.png,12,1,0.08333333333333333,1,OC,0.811332,hog_svm
+SMITA00088_R_LL.jpg,Normal,SMITA00088,data/processed/train/Normal/SMITA00088_R_LL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8161490833333334,oralcnn_s
+SMITA00090_R_RB.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_RB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8838545,hog_softmax
+SMITA00090_R_UL.jpg,Normal,SMITA00090,data/processed/train/Normal/SMITA00090_R_UL_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7599789166666667,hog_svm
+SMITA00115_R_LA.jpeg,Normal,SMITA00115,data/processed/train/Normal/SMITA00115_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.8543024166666666,hog_softmax
+SMITA00115_R_VT.jpeg,Normal,SMITA00115,data/processed/train/Normal/SMITA00115_R_VT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.81898325,hog_svm
+SMITA00129_R_DT.jpeg,Normal,SMITA00129,data/processed/train/Normal/SMITA00129_R_DT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8371705,hog_softmax
+SMITA00130_R_DT.jpg,Normal,SMITA00130,data/processed/train/Normal/SMITA00130_R_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.7312838333333334,hog_softmax
+SMITA00130_R_VT.jpg,Normal,SMITA00130,data/processed/train/Normal/SMITA00130_R_VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7738168333333334,hog_svm
+SMITA00166_R_LB.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_LB_jpg.png,12,1,0.08333333333333333,1,OC,0.7370883333333335,hog_svm
+SMITA00166_R_UL.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_UL_jpg.png,12,1,0.08333333333333333,1,OC,0.7879014166666667,combined_svm
+SMITA00166_R_VT.jpg,Normal,SMITA00166,data/processed/train/Normal/SMITA00166_R_VT_jpg.png,12,1,0.08333333333333333,1,OC,0.82102675,hog_softmax
+SMITA00176_W-DT.jpg,Normal,SMITA00176,data/processed/train/Normal/SMITA00176_W-DT_jpg.png,12,1,0.08333333333333333,1,OC,0.8745920833333334,hog_softmax
+SMITA00176_W-VT.jpg,Normal,SMITA00176,data/processed/train/Normal/SMITA00176_W-VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8622739166666666,hog_softmax
+SMITA00176_W_UA.jpg,Normal,SMITA00176,data/processed/train/Normal/SMITA00176_W_UA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.7327264166666666,hog_softmax
+SMITA00189_W_LA.jpg,Normal,SMITA00189,data/processed/train/Normal/SMITA00189_W_LA_jpg.png,12,1,0.08333333333333333,1,OC,0.8202225,hog_softmax
+SMITA00189_W_LL.jpg,Normal,SMITA00189,data/processed/train/Normal/SMITA00189_W_LL_jpg.png,12,1,0.08333333333333333,1,OC,0.8268067499999999,hog_softmax
+SMITA00202_R_VT.jpg,Normal,SMITA00202,data/processed/train/Normal/SMITA00202_R_VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.829239,combined_svm
+SMITA00246_R_LB.jpg,Normal,SMITA00246,data/processed/train/Normal/SMITA00246_R_LB_jpg.png,12,1,0.08333333333333333,1,OPMD,0.6898864166666666,convnext_tiny
+SMITA00246_R_UA.jpg,Normal,SMITA00246,data/processed/train/Normal/SMITA00246_R_UA_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8343063333333333,combined_svm
+SMITA00265_R_DT.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_DT_jpeg.png,12,1,0.08333333333333333,1,OC,0.8671857500000001,hog_softmax
+SMITA00265_R_LA.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.7623814166666668,hog_softmax
+SMITA00265_R_VT.jpeg,Normal,SMITA00265,data/processed/train/Normal/SMITA00265_R_VT_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8210181666666666,hog_softmax
+SMITA00273_W_VT.jpg,Normal,SMITA00273,data/processed/train/Normal/SMITA00273_W_VT_jpg.png,12,1,0.08333333333333333,1,OPMD,0.8695306666666666,hog_softmax
+SMITA00114_R_LB.jpeg,Normal,SMITA00114,data/processed/val/Normal/SMITA00114_R_LB_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.76608525,combined_softmax
+SMITA00114_R_UL.jpeg,Normal,SMITA00114,data/processed/val/Normal/SMITA00114_R_UL_jpeg.png,12,1,0.08333333333333333,1,OC,0.73274125,combined_softmax
+SMITA00199_R_LA.jpeg,Normal,SMITA00199,data/processed/val/Normal/SMITA00199_R_LA_jpeg.png,12,1,0.08333333333333333,1,OC,0.8286156666666665,hog_softmax
+SMITA00199_R_UA.jpeg,Normal,SMITA00199,data/processed/val/Normal/SMITA00199_R_UA_jpeg.png,12,1,0.08333333333333333,1,OPMD,0.8141186666666668,hog_softmax
+SMITA00199_R_VT.jpeg,Normal,SMITA00199,data/processed/val/Normal/SMITA00199_R_VT_jpeg.png,12,1,0.08333333333333333,1,OC,0.85706575,combined_softmax
+SMITA00204_R_UA.jpg,Normal,SMITA00204,data/processed/val/Normal/SMITA00204_R_UA_jpg.png,12,1,0.08333333333333333,1,OC,0.8438103333333333,combined_svm
+SMITA00207_R_DT.jpg,Normal,SMITA00207,data/processed/val/Normal/SMITA00207_R_DT_jpg.png,12,1,0.08333333333333333,1,OC,0.884144,hog_softmax
+SMITA00207_R_RB.jpg,Normal,SMITA00207,data/processed/val/Normal/SMITA00207_R_RB_jpg.png,12,1,0.08333333333333333,1,OC,0.8338991666666665,combined_softmax
+9 - LA.jpg,Normal,P9,data/processed/test/Normal/9 - LA_jpg.png,24,1,0.041666666666666664,1,OC,0.8032543333333333,hog_softmax
+9 - LL.jpg,Normal,P9,data/processed/test/Normal/9 - LL_jpg.png,24,1,0.041666666666666664,1,OPMD,0.8183788333333334,hog_svm
+SMITA00012_R_DT.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_DT_jpg.png,24,1,0.041666666666666664,1,OC,0.87791075,hog_softmax
+SMITA00012_R_LA.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_LA_jpg.png,24,1,0.041666666666666664,1,OC,0.8819204166666667,combined_softmax
+SMITA00012_R_UA.JPG,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_R_UA_jpg.png,24,1,0.041666666666666664,1,OPMD,0.8228230833333333,combined_svm
+SMITA00012_W_DT.jpeg,Normal,SMITA00012,data/processed/test/Normal/SMITA00012_W_DT_jpeg.png,24,1,0.041666666666666664,1,OPMD,0.8362880833333334,hog_softmax
+SMITA00044_R_VT.JPG,Normal,SMITA00044,data/processed/test/Normal/SMITA00044_R_VT_jpg.png,24,1,0.041666666666666664,1,OC,0.81964725,hog_softmax
+SMITA00110_R_LA.jpeg,Normal,SMITA00110,data/processed/test/Normal/SMITA00110_R_LA_jpeg.png,24,1,0.041666666666666664,1,OC,0.8976222916666666,hog_softmax
+SMITA00110_R_RB.jpeg,Normal,SMITA00110,data/processed/test/Normal/SMITA00110_R_RB_jpeg.png,24,1,0.041666666666666664,1,OC,0.8085830416666666,combined_softmax
+SMITA00184_W_DT.jpg,Normal,SMITA00184,data/processed/test/Normal/SMITA00184_W_DT_jpg.png,24,1,0.041666666666666664,1,OPMD,0.869880625,hog_softmax
+SMITA00184_W_LL.jpeg,Normal,SMITA00184,data/processed/test/Normal/SMITA00184_W_LL_jpeg.png,24,1,0.041666666666666664,1,OC,0.89313275,hog_softmax
+SMITA00276_W_UL.jpg,Normal,SMITA00276,data/processed/test/Normal/SMITA00276_W_UL_jpg.png,24,1,0.041666666666666664,1,OC,0.8600604166666667,hog_softmax
+SMITA00092_R_DT.jpg,Normal,SMITA00092,data/processed/train/Normal/SMITA00092_R_DT_jpg.png,24,1,0.041666666666666664,1,OC,0.7754377916666666,hog_softmax
+SMITA00092_R_UA.jpg,Normal,SMITA00092,data/processed/train/Normal/SMITA00092_R_UA_jpg.png,24,1,0.041666666666666664,1,OC,0.7739507916666667,combined_svm
+SMITA00117_R_LL.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_LL_jpeg.png,24,1,0.041666666666666664,1,OC,0.8327205416666666,hog_svm
+SMITA00117_R_UA.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_UA_jpeg.png,24,1,0.041666666666666664,1,OC,0.8133692083333334,hog_softmax
+SMITA00117_R_UL.jpeg,Normal,SMITA00117,data/processed/train/Normal/SMITA00117_R_UL_jpeg.png,24,1,0.041666666666666664,1,OPMD,0.8493308333333333,combined_svm
+SMITA00177_W_DT.jpg,Normal,SMITA00177,data/processed/train/Normal/SMITA00177_W_DT_jpg.png,24,1,0.041666666666666664,1,OC,0.8602564999999999,hog_softmax
+SMITA00177_W_LA.jpg,Normal,SMITA00177,data/processed/train/Normal/SMITA00177_W_LA_jpg.png,24,1,0.041666666666666664,1,OC,0.8688877083333333,hog_softmax
+SMITA00177_W_UL.jpg,Normal,SMITA00177,data/processed/train/Normal/SMITA00177_W_UL_jpg.png,24,1,0.041666666666666664,1,OC,0.8620811666666667,combined_svm
+SMITA00264_R_DT.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_DT_jpeg.png,24,1,0.041666666666666664,1,OPMD,0.8629589166666666,hog_softmax
+SMITA00264_R_LA.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_LA_jpeg.png,24,1,0.041666666666666664,1,OC,0.8528813749999999,hog_softmax
+SMITA00264_R_UA.jpeg,Normal,SMITA00264,data/processed/train/Normal/SMITA00264_R_UA_jpeg.png,24,1,0.041666666666666664,1,OPMD,0.8046499583333334,combined_svm
+SMITA00185_W_DT.jpeg,Normal,SMITA00185,data/processed/val/Normal/SMITA00185_W_DT_jpeg.png,24,1,0.041666666666666664,1,OPMD,0.7875780833333333,hsv_svm
+SMITA00185_W_LA.jpeg,Normal,SMITA00185,data/processed/val/Normal/SMITA00185_W_LA_jpeg.png,24,1,0.041666666666666664,1,OC,0.8724620416666666,densenet121

@@ -1,0 +1,13 @@
+﻿Nhóm,Mô hình,AUC tổn thương vs Normal,AP tổn thương,Độ nhạy ở ngưỡng argmax,Độ đặc hiệu ở ngưỡng argmax,Ngưỡng chọn trên val (spec val ≥ 90%) → độ nhạy test,→ độ đặc hiệu test,Trần: độ nhạy test nếu spec test ≥ 90%,Trần: độ nhạy test nếu spec test ≥ 80%
+Thủ công,HSV hist + Softmax,0.806,0.245,0.394,0.934,0.409,0.935,0.47,0.667
+Thủ công,HSV hist + SVM,0.761,0.2,0.288,0.939,0.394,0.909,0.439,0.576
+Thủ công,Lab moments + Softmax,0.793,0.2,0.303,0.943,0.47,0.895,0.455,0.621
+Thủ công,Lab moments + SVM,0.777,0.193,0.045,0.988,0.394,0.896,0.394,0.652
+Thủ công,HOG + Softmax,0.68,0.148,0.53,0.724,0.303,0.899,0.303,0.455
+Thủ công,HOG + SVM,0.629,0.105,0.439,0.754,0.212,0.893,0.212,0.303
+Thủ công,Kết hợp + Softmax,0.69,0.144,0.53,0.759,0.318,0.899,0.348,0.485
+Thủ công,Kết hợp + SVM,0.676,0.147,0.515,0.81,0.288,0.911,0.348,0.53
+CNN,OralCNN-S,0.894,0.482,0.364,0.99,0.727,0.901,0.697,0.818
+TL,ConvNeXt-Tiny,0.906,0.559,0.424,0.98,0.697,0.907,0.697,0.848
+TL,EfficientNet-B4,0.964,0.701,0.636,0.981,0.848,0.929,0.894,0.985
+TL,DenseNet-121,0.959,0.681,0.409,0.986,0.848,0.912,0.879,0.97

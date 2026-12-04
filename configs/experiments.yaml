@@ -1,0 +1,69 @@
+# =============================================================================
+# Cấu hình THỰC NGHIỆM — bám theo mục "Thiết kế thực nghiệm" của REPORT.
+# Dữ liệu / tiền xử lý / tăng cường đọc từ configs/data.yaml (không lặp lại ở đây).
+# Chạy: python scripts/run_experiments.py   (xem INSTRUCTION_MODELS.md)
+# =============================================================================
+
+# Ba seed ngẫu nhiên. Mỗi seed: chia lại train/val/test 70:15:15 (theo bệnh nhân, phân tầng
+# theo nhãn) + khởi tạo trọng số + thứ tự lấy mẫu/tăng cường.
+seeds: [42, 43, 44]
+
+# Thiết lập huấn luyện DÙNG CHUNG cho mọi mô hình.
+train:
+  img_size: 224              # ảnh đầu vào 224×224×3 (ràng buộc của bài toán)
+  batch_size: 32
+  epochs: 100                # tối đa
+  optimizer: adam
+  learning_rate: 0.001
+  early_stopping:
+    monitor: val_loss
+    patience: 15
+    restore_best_weights: true
+
+# Nhóm 1 — Khai thác đặc trưng thủ công + {Softmax Regression, SVM}.
+handcrafted:
+  hsv_bins: [16, 4, 4]       # histogram HSV 3 chiều (H × S × V) = 256 bin, chuẩn hoá L1
+  hog:                       # HOG trên ảnh xám 224×224
+    cell: 16                 # ô 16×16 px
+    block: 2                 # khối 2×2 ô, bước trượt 1 ô
+    bins: 9                  # 9 hướng gradient (0–180°)
+  l2: 0.0001                 # hệ số chính quy L2 cho trọng số lớp tuyến tính
+  # Đặc trưng được chuẩn hoá z-score theo tập train rồi chặn trong [-zscore_clip, zscore_clip]
+  # (bin histogram hiếm ở train có std ≈ 0 -> nếu không chặn, giá trị ở val/test bị phóng đại). 0 = tắt.
+  zscore_clip: 5.0
+  # Cân bằng lớp bằng class_weight, cùng "độ mạnh" với bộ lấy mẫu của mô hình học sâu
+  # (augment.balance trong data.yaml: none | sqrt | full).
+  balance: sqrt
+
+# Nhóm 2 — CNN tự thiết kế (Bảng 2): dùng src/oralcnn_s.py.
+cnn:
+  use_bn: true
+  use_dropout: true          # Dropout 0.3 sau FC 64
+
+# Nhóm 3 — Transfer Learning (trọng số ImageNet).
+transfer:
+  weights: imagenet          # imagenet | none (none: khởi tạo ngẫu nhiên, chỉ để chạy thử)
+  freeze_backbone: true      # giai đoạn 1: đóng băng backbone, chỉ học head (lr 0.001 như thiết kế)
+  head_dropout: 0.3          # GAP -> Dropout -> Dense(3, softmax)
+  # Giai đoạn 2 (TUỲ CHỌN, mặc định tắt): mở băng N lớp cuối của backbone rồi tinh chỉnh với lr nhỏ.
+  finetune:
+    enabled: false
+    unfreeze_last_layers: 40 # số lớp cuối của backbone được huấn luyện (BatchNorm luôn giữ đóng băng)
+    learning_rate: 0.00001
+    epochs: 50
+    patience: 10
+  # Ghi đè kích thước ảnh riêng cho từng kiến trúc nếu muốn (mặc định dùng train.img_size).
+  # Ví dụ EfficientNet-B4 gốc dùng 380×380: bỏ comment dòng dưới (tốn bộ nhớ GPU hơn nhiều).
+  img_size_override: {}
+  #   efficientnet_b4: 380
+
+# Danh sách mô hình theo nhóm (tên dùng cho --models). Thứ tự = thứ tự chạy.
+groups:
+  handcrafted: [hsv_softmax, hsv_svm, lab_softmax, lab_svm,
+                hog_softmax, hog_svm, combined_softmax, combined_svm]
+  cnn: [oralcnn_s]
+  transfer: [convnext_tiny, efficientnet_b4, densenet121]
+
+output:
+  dir: checkpoints           # mọi kết quả: checkpoints/runs/<model>/seed_<seed>/...
+  save_model: true           # lưu model.keras (trọng số tốt nhất) cho mỗi lần chạy

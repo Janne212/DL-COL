@@ -1,0 +1,7 @@
+﻿A,B,Phạm vi,Số lượt,Tỉ lệ đúng A,Tỉ lệ đúng B,b (chỉ A đúng),c (chỉ B đúng),p (McNemar),Kết luận (α = 0.05)
+HSV hist + SVM,OralCNN-S,Mọi ảnh — phân loại đúng 3 lớp,1026,0.896,0.949,11,66,0.0,B tốt hơn
+HSV hist + SVM,OralCNN-S,Ảnh tổn thương — phát hiện là tổn thương,66,0.288,0.364,6,11,0.3323,chưa khác biệt
+HSV hist + SVM,DenseNet-121,Mọi ảnh — phân loại đúng 3 lớp,1026,0.896,0.949,16,71,0.0,B tốt hơn
+HSV hist + SVM,DenseNet-121,Ảnh tổn thương — phát hiện là tổn thương,66,0.288,0.409,8,16,0.1516,chưa khác biệt
+OralCNN-S,DenseNet-121,Mọi ảnh — phân loại đúng 3 lớp,1026,0.949,0.949,21,21,1.0,chưa khác biệt
+OralCNN-S,DenseNet-121,Ảnh tổn thương — phát hiện là tổn thương,66,0.364,0.409,10,13,0.6776,chưa khác biệt

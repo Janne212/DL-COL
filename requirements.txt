@@ -1,0 +1,34 @@
+# =============================================================================
+# Thư viện DÙNG CHUNG cho cả hai môi trường của dự án DL-COL
+#   - CPU  (Windows)            : pip install -r requirements-cpu.txt
+#   - GPU  (WSL2 Ubuntu 22.04)  : pip install -r requirements-gpu.txt
+# File này KHÔNG chứa TensorFlow; TensorFlow nằm trong requirements-cpu/gpu.txt.
+# =============================================================================
+
+# Xử lý số liệu & bảng
+numpy>=1.26
+pandas>=2.2
+
+# Trực quan hoá
+matplotlib>=3.8
+seaborn>=0.13
+
+# Học máy cổ điển, chia dữ liệu, đánh giá (confusion matrix, F1, ...)
+scikit-learn>=1.4
+
+# Đọc / xử lý / tăng cường ảnh
+# (bản headless: không cần thư viện GUI, chạy được cả Windows lẫn WSL)
+opencv-python-headless>=4.9
+pillow>=10.0
+
+# Tiện ích
+tqdm>=4.66
+pyyaml>=6.0
+
+# Jupyter (notebook trong VS Code hoặc JupyterLab)
+jupyterlab>=4.2
+ipykernel>=6.29
+ipywidgets>=8.1
+
+# Demo giao diện web (demo/app.py)
+gradio>=6

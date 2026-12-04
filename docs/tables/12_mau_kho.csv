@@ -1,0 +1,44 @@
+﻿Ảnh,Nhãn,Bệnh nhân,Vị trí,Seed (test),Sai /12,Thủ công sai /8,CNN sai /1,TL sai /3,Nhãn sai hay gặp,P(đúng) TC,P(đúng) CNN,P(đúng) TL,Cạnh dài (px),L*,a*,Dấu hiệu
+SMITA00004_W_LB.jpeg,OPMD,SMITA00004,LB,43,12.0,8.0,1.0,3.0,Normal,0.16,0.03,0.21,1554,48.4,19.8,⚠ mờ
+SMITA00176_W_LB.jpg,OPMD,SMITA00176,LB,44,12.0,8.0,1.0,3.0,Normal,0.15,0.13,0.46,1135,55.8,13.8,"⚠ sáng, ít đỏ (a* thấp), cháy sáng"
+Ca 2.png,OC,CA2,–,42,12.0,8.0,1.0,3.0,Normal,0.15,0.0,0.27,789,61.9,18.0,"⚠ sáng, ít đỏ (a* thấp), cháy sáng, nhiều viền đệm"
+SMITA00014_W_LB2.jpeg,OPMD,SMITA00014,LB,43,12.0,8.0,1.0,3.0,Normal,0.29,0.18,0.07,1412,51.1,26.9,⚠ rất đỏ (a* cao)
+SMITA00012_W_LB1.jpeg,OPMD,SMITA00012,LB,"42,44",11.5,8.0,1.0,2.5,Normal,0.2,0.02,0.27,1455,52.7,22.7,"⚠ sáng, mờ, rất đỏ (a* cao)"
+SMITA00012_W_LB2.jpeg,OPMD,SMITA00012,LB,"42,44",11.5,8.0,1.0,2.5,Normal,0.18,0.02,0.19,1509,47.8,22.9,"⚠ rất đỏ (a* cao), mọi đại diện đều rất tự tin sai"
+SMITA00012_W_LB3.jpeg,OPMD,SMITA00012,LB,"42,44",11.0,8.0,1.0,2.0,Normal,0.16,0.02,0.15,1364,51.9,26.4,"⚠ mờ, rất đỏ (a* cao), mọi đại diện đều rất tự tin sai"
+SMITA00014_W_RB.jpeg,OPMD,SMITA00014,RB,43,11.0,8.0,1.0,2.0,Normal,0.32,0.07,0.03,1468,55.6,27.7,"⚠ sáng, mờ, rất đỏ (a* cao)"
+SMITA00034_R_RB3.JPG,OPMD,SMITA00034,RB,44,11.0,8.0,1.0,2.0,Normal,0.21,0.03,0.55,1211,35.3,21.2,⚠ tối
+Ca 4.jpg,OC,CA4,–,"43,44",11.0,7.0,1.0,3.0,Normal,0.24,0.0,0.04,1280,57.5,25.9,"⚠ sáng, rất đỏ (a* cao), nhiều viền đệm"
+SMITA00034_R_LB.JPG,OPMD,SMITA00034,LB,44,11.0,8.0,1.0,2.0,Normal,0.26,0.03,0.78,1211,59.5,19.6,"⚠ sáng, mờ, nhiều viền đệm"
+Ca 8.png,OC,CA8,–,44,11.0,8.0,1.0,2.0,Normal,0.08,0.11,0.33,211,41.4,10.7,"⚠ độ phân giải thấp, tối, ít đỏ (a* thấp)"
+SMITA00014_W_LB1.jpeg,OPMD,SMITA00014,LB,43,11.0,7.0,1.0,3.0,Normal,0.26,0.05,0.15,1441,50.4,22.3,"⚠ mờ, rất đỏ (a* cao), nhiều viền đệm"
+SMITA00017_W_RB.jpg,OPMD,SMITA00017,RB,43,11.0,7.0,1.0,3.0,Normal,0.22,0.05,0.47,1343,58.4,11.5,"⚠ sáng, ít đỏ (a* thấp)"
+SMITA00225_W_LB.jpeg,OPMD,SMITA00225,LB,42,11.0,8.0,1.0,2.0,Normal,0.19,0.29,0.86,878,34.9,18.7,"⚠ độ phân giải thấp, tối, mờ"
+SMITA00273_W_LB.jpg,OPMD,SMITA00273,LB,44,10.0,7.0,0.0,3.0,Normal,0.19,0.63,0.16,1171,52.6,16.6,
+Ca 2.jpg,OC,CA2,–,42,10.0,6.0,1.0,3.0,Normal,0.3,0.0,0.39,618,50.5,24.1,⚠ mờ
+SMITA00238_R_LL.jpg,OPMD,SMITA00238,LL,42,10.0,8.0,1.0,1.0,Normal,0.2,0.0,0.4,1408,64.5,17.1,⚠ sáng
+SMITA00154_R_LB.jpg,OPMD,SMITA00154,LB,44,10.0,8.0,0.0,2.0,Normal,0.13,0.52,0.07,1393,51.3,15.3,⚠ ít đỏ (a* thấp)
+Ca 10.JPEG,OC,CA10,–,42,10.0,8.0,1.0,1.0,Normal,0.23,0.07,0.69,884,46.5,25.1,⚠ tối
+SMITA00218_W_LB2.jpeg,OPMD,SMITA00218,LB,42,10.0,6.0,1.0,3.0,Normal,0.26,0.08,0.11,988,60.4,21.5,"⚠ độ phân giải thấp, sáng, mờ"
+SMITA00262_R_RB1.jpeg,OPMD,SMITA00262,RB,43,9.0,6.0,0.0,3.0,Normal,0.36,0.51,0.36,1242,48.9,15.6,⚠ nhiều viền đệm
+SMITA00034_R_RB1.JPG,OPMD,SMITA00034,RB,44,9.0,6.0,1.0,2.0,Normal,0.22,0.1,0.22,990,44.7,22.1,⚠ rất đỏ (a* cao)
+Ca 6.png,OC,CA6,–,43,9.0,6.0,0.0,3.0,Normal,0.39,0.54,0.06,665,55.5,18.1,
+SMITA00004_W_RB.jpeg,OPMD,SMITA00004,RB,43,9.0,6.0,1.0,2.0,Normal,0.26,0.0,0.45,1297,52.6,20.2,
+Ca 4.png,OC,CA4,–,"43,44",8.5,5.0,1.0,2.5,Normal,0.65,0.01,0.01,548,51.2,26.0,"⚠ độ phân giải thấp, mờ, rất đỏ (a* cao)"
+SMITA00176_W_RB.jpg,OPMD,SMITA00176,RB,44,8.0,4.0,1.0,3.0,Normal,0.12,0.37,0.11,1185,55.0,18.2,⚠ sáng
+SMITA00225_W_RB.jpeg,OPMD,SMITA00225,RB,42,8.0,8.0,0.0,0.0,Normal,0.22,0.63,0.67,1095,43.7,24.8,"⚠ tối, mờ, rất đỏ (a* cao)"
+SMITA00276_W_LB.jpg,OPMD,SMITA00276,LB,"42,44",8.0,6.0,1.0,1.0,Normal,0.1,0.01,0.37,1044,68.5,13.7,"⚠ sáng, ít đỏ (a* thấp), cháy sáng"
+SMITA00291_R_RB.jpeg,OPMD,SMITA00291,RB,43,8.0,7.0,0.0,1.0,Normal,0.12,0.71,0.49,906,43.5,12.2,"⚠ độ phân giải thấp, tối, mờ, ít đỏ (a* thấp)"
+SMITA00035_R_RB.JPG,OPMD,SMITA00035,RB,42,8.0,7.0,0.0,1.0,Normal,0.24,0.82,0.71,1038,44.5,20.6,⚠ nhiều viền đệm
+SMITA00019_W_LB.jpeg,OPMD,SMITA00019,LB,42,8.0,5.0,1.0,2.0,Normal,0.22,0.42,0.84,380,43.7,26.2,"⚠ độ phân giải thấp, tối, mờ, rất đỏ (a* cao)"
+SMITA00184_W_LB.jpeg,OPMD,SMITA00184,LB,"42,44",7.5,6.5,1.0,0.0,Normal,0.13,0.1,0.66,627,50.9,22.4,"⚠ độ phân giải thấp, rất đỏ (a* cao), nhiều viền đệm"
+SMITA00273_W_RB.jpg,OPMD,SMITA00273,RB,44,7.0,4.0,0.0,3.0,Normal,0.16,0.61,0.27,1214,61.7,16.5,⚠ sáng
+SMITA00262_R_RB2.jpeg,OPMD,SMITA00262,RB,43,7.0,5.0,1.0,1.0,Normal,0.55,0.25,0.35,963,42.6,16.6,"⚠ độ phân giải thấp, tối"
+SMITA00238_R_RB.jpg,OPMD,SMITA00238,RB,42,7.0,6.0,0.0,1.0,Normal,0.49,0.99,0.8,1016,47.3,15.4,
+SMITA00291_R_LB.jpeg,OPMD,SMITA00291,LB,43,7.0,4.0,1.0,2.0,Normal,0.39,0.01,0.58,1442,44.7,13.2,"⚠ ít đỏ (a* thấp), nhiều viền đệm"
+SMITA00073_R_RB.jpg,OPMD,SMITA00073,RB,43,6.0,5.0,1.0,0.0,Normal,0.07,0.5,0.98,1312,41.2,12.4,"⚠ tối, ít đỏ (a* thấp)"
+SMITA00262_R_LB.jpeg,OPMD,SMITA00262,LB,43,6.0,5.0,1.0,0.0,Normal,0.27,0.0,0.72,1145,52.4,19.9,⚠ nhiều viền đệm
+SMITA00238_R_LB.jpg,OPMD,SMITA00238,LB,42,6.0,5.0,1.0,0.0,Normal,0.37,0.35,0.71,1169,39.5,13.9,"⚠ tối, ít đỏ (a* thấp)"
+SMITA00034_R_RB2.JPG,OPMD,SMITA00034,RB,44,6.0,4.0,0.0,2.0,Normal,0.18,0.54,0.8,907,44.4,20.6,⚠ độ phân giải thấp
+SMITA00107_R_LB.jpeg,OPMD,SMITA00107,LB,43,6.0,5.0,0.0,1.0,Normal,0.76,0.96,0.31,1191,45.5,18.4,
+SMITA00177_W_RB.jpg,OPMD,SMITA00177,RB,"43,44",6.0,6.0,0.0,0.0,Normal,0.47,0.92,0.99,1615,47.5,14.9,"⚠ ít đỏ (a* thấp), cháy sáng, nhiều viền đệm"

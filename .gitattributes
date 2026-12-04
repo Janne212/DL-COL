@@ -1,0 +1,4 @@
+# Script bash phải giữ xuống dòng kiểu Linux (LF), nếu không WSL báo lỗi $'\r'
+*.sh   text eol=lf
+# Script PowerShell dùng CRLF cho Windows
+*.ps1  text eol=crlf

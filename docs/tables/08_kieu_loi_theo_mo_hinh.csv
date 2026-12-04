@@ -1,0 +1,13 @@
+﻿model,Mô hình,OPMD→Normal,OC→Normal,OPMD→OC,OC→OPMD,Normal→OPMD,Normal→OC
+hsv_softmax,HSV hist + Softmax,11.67,1.67,1.0,0.33,17.33,3.67
+hsv_svm,HSV hist + SVM,13.33,2.33,0.33,0.0,16.0,3.67
+lab_softmax,Lab moments + Softmax,14.0,1.33,0.0,1.0,12.0,6.33
+lab_svm,Lab moments + SVM,18.67,2.33,0.0,0.33,2.33,1.67
+hog_softmax,HOG + Softmax,7.67,2.67,2.33,0.33,53.0,35.33
+hog_svm,HOG + SVM,10.0,2.33,2.67,0.0,49.33,29.33
+combined_softmax,Kết hợp + Softmax,8.67,1.67,4.0,0.67,41.33,35.67
+combined_svm,Kết hợp + SVM,8.67,2.0,3.33,1.0,36.33,24.33
+oralcnn_s,OralCNN-S,11.33,2.67,0.0,0.0,2.0,1.33
+convnext_tiny,ConvNeXt-Tiny,10.0,2.67,0.0,0.33,5.0,1.33
+efficientnet_b4,EfficientNet-B4,6.33,1.67,0.0,0.33,6.0,0.0
+densenet121,DenseNet-121,10.33,2.67,0.0,0.0,3.0,1.33

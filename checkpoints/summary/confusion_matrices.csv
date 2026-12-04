@@ -1,0 +1,649 @@
+model,display,group,seed,split,true,pred,count
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,Normal,Normal,222
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,Normal,OPMD,57
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,Normal,OC,41
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OPMD,Normal,5
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OPMD,OPMD,13
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OPMD,OC,1
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OC,Normal,2
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OC,OPMD,1
+combined_softmax,Kết hợp + Softmax,handcrafted,42,val,OC,OC,0
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,Normal,Normal,245
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,Normal,OPMD,38
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,Normal,OC,37
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OPMD,Normal,7
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OPMD,OPMD,7
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OPMD,OC,5
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OC,Normal,2
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OC,OPMD,0
+combined_softmax,Kết hợp + Softmax,handcrafted,42,test,OC,OC,1
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,Normal,Normal,249
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,Normal,OPMD,46
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,Normal,OC,25
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OPMD,Normal,8
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OPMD,OPMD,11
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OPMD,OC,0
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OC,Normal,1
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OC,OPMD,1
+combined_softmax,Kết hợp + Softmax,handcrafted,43,val,OC,OC,1
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,Normal,Normal,250
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,Normal,OPMD,41
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,Normal,OC,29
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OPMD,Normal,11
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OPMD,OPMD,5
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OPMD,OC,3
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OC,Normal,2
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OC,OPMD,0
+combined_softmax,Kết hợp + Softmax,handcrafted,43,test,OC,OC,1
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,Normal,Normal,242
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,Normal,OPMD,40
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,Normal,OC,38
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OPMD,Normal,4
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OPMD,OPMD,13
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OPMD,OC,2
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OC,Normal,2
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OC,OPMD,1
+combined_softmax,Kết hợp + Softmax,handcrafted,44,val,OC,OC,0
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,Normal,Normal,234
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,Normal,OPMD,45
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,Normal,OC,41
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OPMD,Normal,8
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OPMD,OPMD,7
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OPMD,OC,4
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OC,Normal,1
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OC,OPMD,2
+combined_softmax,Kết hợp + Softmax,handcrafted,44,test,OC,OC,0
+combined_svm,Kết hợp + SVM,handcrafted,42,val,Normal,Normal,255
+combined_svm,Kết hợp + SVM,handcrafted,42,val,Normal,OPMD,42
+combined_svm,Kết hợp + SVM,handcrafted,42,val,Normal,OC,23
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OPMD,Normal,5
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OPMD,OPMD,12
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OPMD,OC,2
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OC,Normal,2
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OC,OPMD,1
+combined_svm,Kết hợp + SVM,handcrafted,42,val,OC,OC,0
+combined_svm,Kết hợp + SVM,handcrafted,42,test,Normal,Normal,265
+combined_svm,Kết hợp + SVM,handcrafted,42,test,Normal,OPMD,31
+combined_svm,Kết hợp + SVM,handcrafted,42,test,Normal,OC,24
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OPMD,Normal,7
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OPMD,OPMD,8
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OPMD,OC,4
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OC,Normal,3
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OC,OPMD,0
+combined_svm,Kết hợp + SVM,handcrafted,42,test,OC,OC,0
+combined_svm,Kết hợp + SVM,handcrafted,43,val,Normal,Normal,264
+combined_svm,Kết hợp + SVM,handcrafted,43,val,Normal,OPMD,25
+combined_svm,Kết hợp + SVM,handcrafted,43,val,Normal,OC,31
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OPMD,Normal,8
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OPMD,OPMD,7
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OPMD,OC,4
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OC,Normal,1
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OC,OPMD,1
+combined_svm,Kết hợp + SVM,handcrafted,43,val,OC,OC,1
+combined_svm,Kết hợp + SVM,handcrafted,43,test,Normal,Normal,268
+combined_svm,Kết hợp + SVM,handcrafted,43,test,Normal,OPMD,30
+combined_svm,Kết hợp + SVM,handcrafted,43,test,Normal,OC,22
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OPMD,Normal,11
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OPMD,OPMD,5
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OPMD,OC,3
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OC,Normal,3
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OC,OPMD,0
+combined_svm,Kết hợp + SVM,handcrafted,43,test,OC,OC,0
+combined_svm,Kết hợp + SVM,handcrafted,44,val,Normal,Normal,242
+combined_svm,Kết hợp + SVM,handcrafted,44,val,Normal,OPMD,42
+combined_svm,Kết hợp + SVM,handcrafted,44,val,Normal,OC,36
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OPMD,Normal,6
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OPMD,OPMD,10
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OPMD,OC,3
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OC,Normal,1
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OC,OPMD,2
+combined_svm,Kết hợp + SVM,handcrafted,44,val,OC,OC,0
+combined_svm,Kết hợp + SVM,handcrafted,44,test,Normal,Normal,245
+combined_svm,Kết hợp + SVM,handcrafted,44,test,Normal,OPMD,48
+combined_svm,Kết hợp + SVM,handcrafted,44,test,Normal,OC,27
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OPMD,Normal,8
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OPMD,OPMD,8
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OPMD,OC,3
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OC,Normal,0
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OC,OPMD,3
+combined_svm,Kết hợp + SVM,handcrafted,44,test,OC,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,Normal,Normal,311
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,Normal,OPMD,8
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,Normal,OC,1
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OPMD,Normal,9
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OPMD,OPMD,10
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OC,Normal,3
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OC,OPMD,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,val,OC,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,Normal,Normal,318
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,Normal,OPMD,2
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,Normal,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OPMD,Normal,9
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OPMD,OPMD,10
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OC,Normal,3
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OC,OPMD,0
+convnext_tiny,ConvNeXt-Tiny,transfer,42,test,OC,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,Normal,Normal,314
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,Normal,OPMD,5
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,Normal,OC,1
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OPMD,Normal,9
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OPMD,OPMD,10
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OC,Normal,3
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OC,OPMD,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,val,OC,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,Normal,Normal,314
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,Normal,OPMD,4
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,Normal,OC,2
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OPMD,Normal,8
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OPMD,OPMD,11
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OC,Normal,3
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OC,OPMD,0
+convnext_tiny,ConvNeXt-Tiny,transfer,43,test,OC,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,Normal,Normal,312
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,Normal,OPMD,6
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,Normal,OC,2
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OPMD,Normal,11
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OPMD,OPMD,8
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OC,Normal,2
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OC,OPMD,0
+convnext_tiny,ConvNeXt-Tiny,transfer,44,val,OC,OC,1
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,Normal,Normal,309
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,Normal,OPMD,9
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,Normal,OC,2
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OPMD,Normal,13
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OPMD,OPMD,6
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OPMD,OC,0
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OC,Normal,2
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OC,OPMD,1
+convnext_tiny,ConvNeXt-Tiny,transfer,44,test,OC,OC,0
+densenet121,DenseNet-121,transfer,42,val,Normal,Normal,318
+densenet121,DenseNet-121,transfer,42,val,Normal,OPMD,1
+densenet121,DenseNet-121,transfer,42,val,Normal,OC,1
+densenet121,DenseNet-121,transfer,42,val,OPMD,Normal,9
+densenet121,DenseNet-121,transfer,42,val,OPMD,OPMD,10
+densenet121,DenseNet-121,transfer,42,val,OPMD,OC,0
+densenet121,DenseNet-121,transfer,42,val,OC,Normal,2
+densenet121,DenseNet-121,transfer,42,val,OC,OPMD,0
+densenet121,DenseNet-121,transfer,42,val,OC,OC,1
+densenet121,DenseNet-121,transfer,42,test,Normal,Normal,317
+densenet121,DenseNet-121,transfer,42,test,Normal,OPMD,2
+densenet121,DenseNet-121,transfer,42,test,Normal,OC,1
+densenet121,DenseNet-121,transfer,42,test,OPMD,Normal,9
+densenet121,DenseNet-121,transfer,42,test,OPMD,OPMD,10
+densenet121,DenseNet-121,transfer,42,test,OPMD,OC,0
+densenet121,DenseNet-121,transfer,42,test,OC,Normal,2
+densenet121,DenseNet-121,transfer,42,test,OC,OPMD,0
+densenet121,DenseNet-121,transfer,42,test,OC,OC,1
+densenet121,DenseNet-121,transfer,43,val,Normal,Normal,310
+densenet121,DenseNet-121,transfer,43,val,Normal,OPMD,10
+densenet121,DenseNet-121,transfer,43,val,Normal,OC,0
+densenet121,DenseNet-121,transfer,43,val,OPMD,Normal,7
+densenet121,DenseNet-121,transfer,43,val,OPMD,OPMD,12
+densenet121,DenseNet-121,transfer,43,val,OPMD,OC,0
+densenet121,DenseNet-121,transfer,43,val,OC,Normal,2
+densenet121,DenseNet-121,transfer,43,val,OC,OPMD,0
+densenet121,DenseNet-121,transfer,43,val,OC,OC,1
+densenet121,DenseNet-121,transfer,43,test,Normal,Normal,316
+densenet121,DenseNet-121,transfer,43,test,Normal,OPMD,3
+densenet121,DenseNet-121,transfer,43,test,Normal,OC,1
+densenet121,DenseNet-121,transfer,43,test,OPMD,Normal,11
+densenet121,DenseNet-121,transfer,43,test,OPMD,OPMD,8
+densenet121,DenseNet-121,transfer,43,test,OPMD,OC,0
+densenet121,DenseNet-121,transfer,43,test,OC,Normal,3
+densenet121,DenseNet-121,transfer,43,test,OC,OPMD,0
+densenet121,DenseNet-121,transfer,43,test,OC,OC,0
+densenet121,DenseNet-121,transfer,44,val,Normal,Normal,316
+densenet121,DenseNet-121,transfer,44,val,Normal,OPMD,4
+densenet121,DenseNet-121,transfer,44,val,Normal,OC,0
+densenet121,DenseNet-121,transfer,44,val,OPMD,Normal,9
+densenet121,DenseNet-121,transfer,44,val,OPMD,OPMD,10
+densenet121,DenseNet-121,transfer,44,val,OPMD,OC,0
+densenet121,DenseNet-121,transfer,44,val,OC,Normal,3
+densenet121,DenseNet-121,transfer,44,val,OC,OPMD,0
+densenet121,DenseNet-121,transfer,44,val,OC,OC,0
+densenet121,DenseNet-121,transfer,44,test,Normal,Normal,314
+densenet121,DenseNet-121,transfer,44,test,Normal,OPMD,4
+densenet121,DenseNet-121,transfer,44,test,Normal,OC,2
+densenet121,DenseNet-121,transfer,44,test,OPMD,Normal,11
+densenet121,DenseNet-121,transfer,44,test,OPMD,OPMD,8
+densenet121,DenseNet-121,transfer,44,test,OPMD,OC,0
+densenet121,DenseNet-121,transfer,44,test,OC,Normal,3
+densenet121,DenseNet-121,transfer,44,test,OC,OPMD,0
+densenet121,DenseNet-121,transfer,44,test,OC,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,42,val,Normal,Normal,310
+efficientnet_b4,EfficientNet-B4,transfer,42,val,Normal,OPMD,10
+efficientnet_b4,EfficientNet-B4,transfer,42,val,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OPMD,Normal,5
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OPMD,OPMD,14
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OC,Normal,2
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OC,OPMD,0
+efficientnet_b4,EfficientNet-B4,transfer,42,val,OC,OC,1
+efficientnet_b4,EfficientNet-B4,transfer,42,test,Normal,Normal,317
+efficientnet_b4,EfficientNet-B4,transfer,42,test,Normal,OPMD,3
+efficientnet_b4,EfficientNet-B4,transfer,42,test,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OPMD,Normal,3
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OPMD,OPMD,16
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OC,Normal,2
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OC,OPMD,0
+efficientnet_b4,EfficientNet-B4,transfer,42,test,OC,OC,1
+efficientnet_b4,EfficientNet-B4,transfer,43,val,Normal,Normal,306
+efficientnet_b4,EfficientNet-B4,transfer,43,val,Normal,OPMD,14
+efficientnet_b4,EfficientNet-B4,transfer,43,val,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OPMD,Normal,7
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OPMD,OPMD,12
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OC,Normal,3
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OC,OPMD,0
+efficientnet_b4,EfficientNet-B4,transfer,43,val,OC,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,43,test,Normal,Normal,313
+efficientnet_b4,EfficientNet-B4,transfer,43,test,Normal,OPMD,7
+efficientnet_b4,EfficientNet-B4,transfer,43,test,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OPMD,Normal,7
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OPMD,OPMD,12
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OC,Normal,2
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OC,OPMD,1
+efficientnet_b4,EfficientNet-B4,transfer,43,test,OC,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,val,Normal,Normal,317
+efficientnet_b4,EfficientNet-B4,transfer,44,val,Normal,OPMD,3
+efficientnet_b4,EfficientNet-B4,transfer,44,val,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OPMD,Normal,9
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OPMD,OPMD,10
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OC,Normal,3
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OC,OPMD,0
+efficientnet_b4,EfficientNet-B4,transfer,44,val,OC,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,test,Normal,Normal,312
+efficientnet_b4,EfficientNet-B4,transfer,44,test,Normal,OPMD,8
+efficientnet_b4,EfficientNet-B4,transfer,44,test,Normal,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OPMD,Normal,9
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OPMD,OPMD,10
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OPMD,OC,0
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OC,Normal,1
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OC,OPMD,0
+efficientnet_b4,EfficientNet-B4,transfer,44,test,OC,OC,2
+hog_softmax,HOG + Softmax,handcrafted,42,val,Normal,Normal,249
+hog_softmax,HOG + Softmax,handcrafted,42,val,Normal,OPMD,52
+hog_softmax,HOG + Softmax,handcrafted,42,val,Normal,OC,19
+hog_softmax,HOG + Softmax,handcrafted,42,val,OPMD,Normal,9
+hog_softmax,HOG + Softmax,handcrafted,42,val,OPMD,OPMD,10
+hog_softmax,HOG + Softmax,handcrafted,42,val,OPMD,OC,0
+hog_softmax,HOG + Softmax,handcrafted,42,val,OC,Normal,1
+hog_softmax,HOG + Softmax,handcrafted,42,val,OC,OPMD,2
+hog_softmax,HOG + Softmax,handcrafted,42,val,OC,OC,0
+hog_softmax,HOG + Softmax,handcrafted,42,test,Normal,Normal,263
+hog_softmax,HOG + Softmax,handcrafted,42,test,Normal,OPMD,38
+hog_softmax,HOG + Softmax,handcrafted,42,test,Normal,OC,19
+hog_softmax,HOG + Softmax,handcrafted,42,test,OPMD,Normal,9
+hog_softmax,HOG + Softmax,handcrafted,42,test,OPMD,OPMD,8
+hog_softmax,HOG + Softmax,handcrafted,42,test,OPMD,OC,2
+hog_softmax,HOG + Softmax,handcrafted,42,test,OC,Normal,3
+hog_softmax,HOG + Softmax,handcrafted,42,test,OC,OPMD,0
+hog_softmax,HOG + Softmax,handcrafted,42,test,OC,OC,0
+hog_softmax,HOG + Softmax,handcrafted,43,val,Normal,Normal,256
+hog_softmax,HOG + Softmax,handcrafted,43,val,Normal,OPMD,54
+hog_softmax,HOG + Softmax,handcrafted,43,val,Normal,OC,10
+hog_softmax,HOG + Softmax,handcrafted,43,val,OPMD,Normal,10
+hog_softmax,HOG + Softmax,handcrafted,43,val,OPMD,OPMD,8
+hog_softmax,HOG + Softmax,handcrafted,43,val,OPMD,OC,1
+hog_softmax,HOG + Softmax,handcrafted,43,val,OC,Normal,2
+hog_softmax,HOG + Softmax,handcrafted,43,val,OC,OPMD,1
+hog_softmax,HOG + Softmax,handcrafted,43,val,OC,OC,0
+hog_softmax,HOG + Softmax,handcrafted,43,test,Normal,Normal,259
+hog_softmax,HOG + Softmax,handcrafted,43,test,Normal,OPMD,52
+hog_softmax,HOG + Softmax,handcrafted,43,test,Normal,OC,9
+hog_softmax,HOG + Softmax,handcrafted,43,test,OPMD,Normal,8
+hog_softmax,HOG + Softmax,handcrafted,43,test,OPMD,OPMD,10
+hog_softmax,HOG + Softmax,handcrafted,43,test,OPMD,OC,1
+hog_softmax,HOG + Softmax,handcrafted,43,test,OC,Normal,2
+hog_softmax,HOG + Softmax,handcrafted,43,test,OC,OPMD,1
+hog_softmax,HOG + Softmax,handcrafted,43,test,OC,OC,0
+hog_softmax,HOG + Softmax,handcrafted,44,val,Normal,Normal,170
+hog_softmax,HOG + Softmax,handcrafted,44,val,Normal,OPMD,76
+hog_softmax,HOG + Softmax,handcrafted,44,val,Normal,OC,74
+hog_softmax,HOG + Softmax,handcrafted,44,val,OPMD,Normal,5
+hog_softmax,HOG + Softmax,handcrafted,44,val,OPMD,OPMD,12
+hog_softmax,HOG + Softmax,handcrafted,44,val,OPMD,OC,2
+hog_softmax,HOG + Softmax,handcrafted,44,val,OC,Normal,1
+hog_softmax,HOG + Softmax,handcrafted,44,val,OC,OPMD,0
+hog_softmax,HOG + Softmax,handcrafted,44,val,OC,OC,2
+hog_softmax,HOG + Softmax,handcrafted,44,test,Normal,Normal,173
+hog_softmax,HOG + Softmax,handcrafted,44,test,Normal,OPMD,69
+hog_softmax,HOG + Softmax,handcrafted,44,test,Normal,OC,78
+hog_softmax,HOG + Softmax,handcrafted,44,test,OPMD,Normal,6
+hog_softmax,HOG + Softmax,handcrafted,44,test,OPMD,OPMD,9
+hog_softmax,HOG + Softmax,handcrafted,44,test,OPMD,OC,4
+hog_softmax,HOG + Softmax,handcrafted,44,test,OC,Normal,3
+hog_softmax,HOG + Softmax,handcrafted,44,test,OC,OPMD,0
+hog_softmax,HOG + Softmax,handcrafted,44,test,OC,OC,0
+hog_svm,HOG + SVM,handcrafted,42,val,Normal,Normal,250
+hog_svm,HOG + SVM,handcrafted,42,val,Normal,OPMD,48
+hog_svm,HOG + SVM,handcrafted,42,val,Normal,OC,22
+hog_svm,HOG + SVM,handcrafted,42,val,OPMD,Normal,8
+hog_svm,HOG + SVM,handcrafted,42,val,OPMD,OPMD,11
+hog_svm,HOG + SVM,handcrafted,42,val,OPMD,OC,0
+hog_svm,HOG + SVM,handcrafted,42,val,OC,Normal,3
+hog_svm,HOG + SVM,handcrafted,42,val,OC,OPMD,0
+hog_svm,HOG + SVM,handcrafted,42,val,OC,OC,0
+hog_svm,HOG + SVM,handcrafted,42,test,Normal,Normal,253
+hog_svm,HOG + SVM,handcrafted,42,test,Normal,OPMD,36
+hog_svm,HOG + SVM,handcrafted,42,test,Normal,OC,31
+hog_svm,HOG + SVM,handcrafted,42,test,OPMD,Normal,11
+hog_svm,HOG + SVM,handcrafted,42,test,OPMD,OPMD,7
+hog_svm,HOG + SVM,handcrafted,42,test,OPMD,OC,1
+hog_svm,HOG + SVM,handcrafted,42,test,OC,Normal,2
+hog_svm,HOG + SVM,handcrafted,42,test,OC,OPMD,0
+hog_svm,HOG + SVM,handcrafted,42,test,OC,OC,1
+hog_svm,HOG + SVM,handcrafted,43,val,Normal,Normal,242
+hog_svm,HOG + SVM,handcrafted,43,val,Normal,OPMD,53
+hog_svm,HOG + SVM,handcrafted,43,val,Normal,OC,25
+hog_svm,HOG + SVM,handcrafted,43,val,OPMD,Normal,9
+hog_svm,HOG + SVM,handcrafted,43,val,OPMD,OPMD,6
+hog_svm,HOG + SVM,handcrafted,43,val,OPMD,OC,4
+hog_svm,HOG + SVM,handcrafted,43,val,OC,Normal,2
+hog_svm,HOG + SVM,handcrafted,43,val,OC,OPMD,0
+hog_svm,HOG + SVM,handcrafted,43,val,OC,OC,1
+hog_svm,HOG + SVM,handcrafted,43,test,Normal,Normal,240
+hog_svm,HOG + SVM,handcrafted,43,test,Normal,OPMD,59
+hog_svm,HOG + SVM,handcrafted,43,test,Normal,OC,21
+hog_svm,HOG + SVM,handcrafted,43,test,OPMD,Normal,10
+hog_svm,HOG + SVM,handcrafted,43,test,OPMD,OPMD,6
+hog_svm,HOG + SVM,handcrafted,43,test,OPMD,OC,3
+hog_svm,HOG + SVM,handcrafted,43,test,OC,Normal,2
+hog_svm,HOG + SVM,handcrafted,43,test,OC,OPMD,0
+hog_svm,HOG + SVM,handcrafted,43,test,OC,OC,1
+hog_svm,HOG + SVM,handcrafted,44,val,Normal,Normal,237
+hog_svm,HOG + SVM,handcrafted,44,val,Normal,OPMD,51
+hog_svm,HOG + SVM,handcrafted,44,val,Normal,OC,32
+hog_svm,HOG + SVM,handcrafted,44,val,OPMD,Normal,9
+hog_svm,HOG + SVM,handcrafted,44,val,OPMD,OPMD,10
+hog_svm,HOG + SVM,handcrafted,44,val,OPMD,OC,0
+hog_svm,HOG + SVM,handcrafted,44,val,OC,Normal,2
+hog_svm,HOG + SVM,handcrafted,44,val,OC,OPMD,1
+hog_svm,HOG + SVM,handcrafted,44,val,OC,OC,0
+hog_svm,HOG + SVM,handcrafted,44,test,Normal,Normal,231
+hog_svm,HOG + SVM,handcrafted,44,test,Normal,OPMD,53
+hog_svm,HOG + SVM,handcrafted,44,test,Normal,OC,36
+hog_svm,HOG + SVM,handcrafted,44,test,OPMD,Normal,9
+hog_svm,HOG + SVM,handcrafted,44,test,OPMD,OPMD,6
+hog_svm,HOG + SVM,handcrafted,44,test,OPMD,OC,4
+hog_svm,HOG + SVM,handcrafted,44,test,OC,Normal,3
+hog_svm,HOG + SVM,handcrafted,44,test,OC,OPMD,0
+hog_svm,HOG + SVM,handcrafted,44,test,OC,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,Normal,Normal,287
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,Normal,OPMD,26
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,Normal,OC,7
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OPMD,Normal,6
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OPMD,OPMD,13
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OPMD,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OC,Normal,2
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OC,OPMD,0
+hsv_softmax,HSV hist + Softmax,handcrafted,42,val,OC,OC,1
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,Normal,Normal,301
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,Normal,OPMD,15
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,Normal,OC,4
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OPMD,Normal,12
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OPMD,OPMD,7
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OPMD,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OC,Normal,2
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OC,OPMD,1
+hsv_softmax,HSV hist + Softmax,handcrafted,42,test,OC,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,Normal,Normal,288
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,Normal,OPMD,20
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,Normal,OC,12
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OPMD,Normal,6
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OPMD,OPMD,13
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OPMD,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OC,Normal,2
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OC,OPMD,0
+hsv_softmax,HSV hist + Softmax,handcrafted,43,val,OC,OC,1
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,Normal,Normal,301
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,Normal,OPMD,15
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,Normal,OC,4
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OPMD,Normal,9
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OPMD,OPMD,7
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OPMD,OC,3
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OC,Normal,1
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OC,OPMD,0
+hsv_softmax,HSV hist + Softmax,handcrafted,43,test,OC,OC,2
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,Normal,Normal,295
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,Normal,OPMD,13
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,Normal,OC,12
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OPMD,Normal,9
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OPMD,OPMD,8
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OPMD,OC,2
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OC,Normal,3
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OC,OPMD,0
+hsv_softmax,HSV hist + Softmax,handcrafted,44,val,OC,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,Normal,Normal,295
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,Normal,OPMD,22
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,Normal,OC,3
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OPMD,Normal,14
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OPMD,OPMD,5
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OPMD,OC,0
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OC,Normal,2
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OC,OPMD,0
+hsv_softmax,HSV hist + Softmax,handcrafted,44,test,OC,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,42,val,Normal,Normal,295
+hsv_svm,HSV hist + SVM,handcrafted,42,val,Normal,OPMD,22
+hsv_svm,HSV hist + SVM,handcrafted,42,val,Normal,OC,3
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OPMD,Normal,8
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OPMD,OPMD,11
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OPMD,OC,0
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OC,Normal,2
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,42,val,OC,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,42,test,Normal,Normal,301
+hsv_svm,HSV hist + SVM,handcrafted,42,test,Normal,OPMD,14
+hsv_svm,HSV hist + SVM,handcrafted,42,test,Normal,OC,5
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OPMD,Normal,14
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OPMD,OPMD,5
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OPMD,OC,0
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OC,Normal,3
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,42,test,OC,OC,0
+hsv_svm,HSV hist + SVM,handcrafted,43,val,Normal,Normal,293
+hsv_svm,HSV hist + SVM,handcrafted,43,val,Normal,OPMD,17
+hsv_svm,HSV hist + SVM,handcrafted,43,val,Normal,OC,10
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OPMD,Normal,6
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OPMD,OPMD,12
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OPMD,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OC,Normal,2
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,43,val,OC,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,43,test,Normal,Normal,303
+hsv_svm,HSV hist + SVM,handcrafted,43,test,Normal,OPMD,14
+hsv_svm,HSV hist + SVM,handcrafted,43,test,Normal,OC,3
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OPMD,Normal,11
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OPMD,OPMD,7
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OPMD,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OC,Normal,2
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,43,test,OC,OC,1
+hsv_svm,HSV hist + SVM,handcrafted,44,val,Normal,Normal,298
+hsv_svm,HSV hist + SVM,handcrafted,44,val,Normal,OPMD,12
+hsv_svm,HSV hist + SVM,handcrafted,44,val,Normal,OC,10
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OPMD,Normal,9
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OPMD,OPMD,8
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OPMD,OC,2
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OC,Normal,3
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,44,val,OC,OC,0
+hsv_svm,HSV hist + SVM,handcrafted,44,test,Normal,Normal,297
+hsv_svm,HSV hist + SVM,handcrafted,44,test,Normal,OPMD,20
+hsv_svm,HSV hist + SVM,handcrafted,44,test,Normal,OC,3
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OPMD,Normal,15
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OPMD,OPMD,4
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OPMD,OC,0
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OC,Normal,2
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OC,OPMD,0
+hsv_svm,HSV hist + SVM,handcrafted,44,test,OC,OC,1
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,Normal,Normal,301
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,Normal,OPMD,11
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,Normal,OC,8
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OPMD,Normal,12
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OPMD,OPMD,7
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OPMD,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OC,Normal,0
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OC,OPMD,2
+lab_softmax,Lab moments + Softmax,handcrafted,42,val,OC,OC,1
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,Normal,Normal,304
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,Normal,OPMD,10
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,Normal,OC,6
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OPMD,Normal,15
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OPMD,OPMD,4
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OPMD,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OC,Normal,2
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OC,OPMD,1
+lab_softmax,Lab moments + Softmax,handcrafted,42,test,OC,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,Normal,Normal,299
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,Normal,OPMD,18
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,Normal,OC,3
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OPMD,Normal,10
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OPMD,OPMD,8
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OPMD,OC,1
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OC,Normal,2
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OC,OPMD,0
+lab_softmax,Lab moments + Softmax,handcrafted,43,val,OC,OC,1
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,Normal,Normal,302
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,Normal,OPMD,13
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,Normal,OC,5
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OPMD,Normal,11
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OPMD,OPMD,8
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OPMD,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OC,Normal,2
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OC,OPMD,0
+lab_softmax,Lab moments + Softmax,handcrafted,43,test,OC,OC,1
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,Normal,Normal,306
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,Normal,OPMD,10
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,Normal,OC,4
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OPMD,Normal,11
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OPMD,OPMD,8
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OPMD,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OC,Normal,3
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OC,OPMD,0
+lab_softmax,Lab moments + Softmax,handcrafted,44,val,OC,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,Normal,Normal,299
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,Normal,OPMD,13
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,Normal,OC,8
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OPMD,Normal,16
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OPMD,OPMD,3
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OPMD,OC,0
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OC,Normal,0
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OC,OPMD,2
+lab_softmax,Lab moments + Softmax,handcrafted,44,test,OC,OC,1
+lab_svm,Lab moments + SVM,handcrafted,42,val,Normal,Normal,315
+lab_svm,Lab moments + SVM,handcrafted,42,val,Normal,OPMD,4
+lab_svm,Lab moments + SVM,handcrafted,42,val,Normal,OC,1
+lab_svm,Lab moments + SVM,handcrafted,42,val,OPMD,Normal,17
+lab_svm,Lab moments + SVM,handcrafted,42,val,OPMD,OPMD,2
+lab_svm,Lab moments + SVM,handcrafted,42,val,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,42,val,OC,Normal,2
+lab_svm,Lab moments + SVM,handcrafted,42,val,OC,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,42,val,OC,OC,0
+lab_svm,Lab moments + SVM,handcrafted,42,test,Normal,Normal,317
+lab_svm,Lab moments + SVM,handcrafted,42,test,Normal,OPMD,3
+lab_svm,Lab moments + SVM,handcrafted,42,test,Normal,OC,0
+lab_svm,Lab moments + SVM,handcrafted,42,test,OPMD,Normal,18
+lab_svm,Lab moments + SVM,handcrafted,42,test,OPMD,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,42,test,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,42,test,OC,Normal,3
+lab_svm,Lab moments + SVM,handcrafted,42,test,OC,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,42,test,OC,OC,0
+lab_svm,Lab moments + SVM,handcrafted,43,val,Normal,Normal,319
+lab_svm,Lab moments + SVM,handcrafted,43,val,Normal,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,43,val,Normal,OC,0
+lab_svm,Lab moments + SVM,handcrafted,43,val,OPMD,Normal,18
+lab_svm,Lab moments + SVM,handcrafted,43,val,OPMD,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,43,val,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,43,val,OC,Normal,2
+lab_svm,Lab moments + SVM,handcrafted,43,val,OC,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,43,val,OC,OC,1
+lab_svm,Lab moments + SVM,handcrafted,43,test,Normal,Normal,317
+lab_svm,Lab moments + SVM,handcrafted,43,test,Normal,OPMD,2
+lab_svm,Lab moments + SVM,handcrafted,43,test,Normal,OC,1
+lab_svm,Lab moments + SVM,handcrafted,43,test,OPMD,Normal,19
+lab_svm,Lab moments + SVM,handcrafted,43,test,OPMD,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,43,test,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,43,test,OC,Normal,3
+lab_svm,Lab moments + SVM,handcrafted,43,test,OC,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,43,test,OC,OC,0
+lab_svm,Lab moments + SVM,handcrafted,44,val,Normal,Normal,318
+lab_svm,Lab moments + SVM,handcrafted,44,val,Normal,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,44,val,Normal,OC,1
+lab_svm,Lab moments + SVM,handcrafted,44,val,OPMD,Normal,16
+lab_svm,Lab moments + SVM,handcrafted,44,val,OPMD,OPMD,3
+lab_svm,Lab moments + SVM,handcrafted,44,val,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,44,val,OC,Normal,3
+lab_svm,Lab moments + SVM,handcrafted,44,val,OC,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,44,val,OC,OC,0
+lab_svm,Lab moments + SVM,handcrafted,44,test,Normal,Normal,314
+lab_svm,Lab moments + SVM,handcrafted,44,test,Normal,OPMD,2
+lab_svm,Lab moments + SVM,handcrafted,44,test,Normal,OC,4
+lab_svm,Lab moments + SVM,handcrafted,44,test,OPMD,Normal,19
+lab_svm,Lab moments + SVM,handcrafted,44,test,OPMD,OPMD,0
+lab_svm,Lab moments + SVM,handcrafted,44,test,OPMD,OC,0
+lab_svm,Lab moments + SVM,handcrafted,44,test,OC,Normal,1
+lab_svm,Lab moments + SVM,handcrafted,44,test,OC,OPMD,1
+lab_svm,Lab moments + SVM,handcrafted,44,test,OC,OC,1
+oralcnn_s,OralCNN-S,cnn,42,val,Normal,Normal,315
+oralcnn_s,OralCNN-S,cnn,42,val,Normal,OPMD,4
+oralcnn_s,OralCNN-S,cnn,42,val,Normal,OC,1
+oralcnn_s,OralCNN-S,cnn,42,val,OPMD,Normal,6
+oralcnn_s,OralCNN-S,cnn,42,val,OPMD,OPMD,13
+oralcnn_s,OralCNN-S,cnn,42,val,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,42,val,OC,Normal,3
+oralcnn_s,OralCNN-S,cnn,42,val,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,42,val,OC,OC,0
+oralcnn_s,OralCNN-S,cnn,42,test,Normal,Normal,318
+oralcnn_s,OralCNN-S,cnn,42,test,Normal,OPMD,1
+oralcnn_s,OralCNN-S,cnn,42,test,Normal,OC,1
+oralcnn_s,OralCNN-S,cnn,42,test,OPMD,Normal,12
+oralcnn_s,OralCNN-S,cnn,42,test,OPMD,OPMD,7
+oralcnn_s,OralCNN-S,cnn,42,test,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,42,test,OC,Normal,3
+oralcnn_s,OralCNN-S,cnn,42,test,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,42,test,OC,OC,0
+oralcnn_s,OralCNN-S,cnn,43,val,Normal,Normal,317
+oralcnn_s,OralCNN-S,cnn,43,val,Normal,OPMD,3
+oralcnn_s,OralCNN-S,cnn,43,val,Normal,OC,0
+oralcnn_s,OralCNN-S,cnn,43,val,OPMD,Normal,7
+oralcnn_s,OralCNN-S,cnn,43,val,OPMD,OPMD,12
+oralcnn_s,OralCNN-S,cnn,43,val,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,43,val,OC,Normal,2
+oralcnn_s,OralCNN-S,cnn,43,val,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,43,val,OC,OC,1
+oralcnn_s,OralCNN-S,cnn,43,test,Normal,Normal,316
+oralcnn_s,OralCNN-S,cnn,43,test,Normal,OPMD,1
+oralcnn_s,OralCNN-S,cnn,43,test,Normal,OC,3
+oralcnn_s,OralCNN-S,cnn,43,test,OPMD,Normal,12
+oralcnn_s,OralCNN-S,cnn,43,test,OPMD,OPMD,7
+oralcnn_s,OralCNN-S,cnn,43,test,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,43,test,OC,Normal,2
+oralcnn_s,OralCNN-S,cnn,43,test,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,43,test,OC,OC,1
+oralcnn_s,OralCNN-S,cnn,44,val,Normal,Normal,317
+oralcnn_s,OralCNN-S,cnn,44,val,Normal,OPMD,2
+oralcnn_s,OralCNN-S,cnn,44,val,Normal,OC,1
+oralcnn_s,OralCNN-S,cnn,44,val,OPMD,Normal,11
+oralcnn_s,OralCNN-S,cnn,44,val,OPMD,OPMD,8
+oralcnn_s,OralCNN-S,cnn,44,val,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,44,val,OC,Normal,3
+oralcnn_s,OralCNN-S,cnn,44,val,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,44,val,OC,OC,0
+oralcnn_s,OralCNN-S,cnn,44,test,Normal,Normal,316
+oralcnn_s,OralCNN-S,cnn,44,test,Normal,OPMD,4
+oralcnn_s,OralCNN-S,cnn,44,test,Normal,OC,0
+oralcnn_s,OralCNN-S,cnn,44,test,OPMD,Normal,10
+oralcnn_s,OralCNN-S,cnn,44,test,OPMD,OPMD,9
+oralcnn_s,OralCNN-S,cnn,44,test,OPMD,OC,0
+oralcnn_s,OralCNN-S,cnn,44,test,OC,Normal,3
+oralcnn_s,OralCNN-S,cnn,44,test,OC,OPMD,0
+oralcnn_s,OralCNN-S,cnn,44,test,OC,OC,0

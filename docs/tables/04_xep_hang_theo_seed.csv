@@ -1,0 +1,13 @@
+﻿,Nhóm,Mô hình,F1 seed 42,F1 seed 43,F1 seed 44,Hạng seed 42,Hạng seed 43,Hạng seed 44,Hạng TB,CV F1 (%)
+hsv_softmax,Thủ công,HSV hist + Softmax,0.427,0.543,0.479,5,2,4,3.67,12.0
+hsv_svm,Thủ công,HSV hist + SVM,0.402,0.518,0.47,6,6,5,5.67,12.5
+lab_softmax,Thủ công,Lab moments + Softmax,0.395,0.524,0.424,7,5,7,6.33,15.2
+lab_svm,Thủ công,Lab moments + SVM,0.35,0.321,0.403,12,12,8,10.67,11.7
+hog_softmax,Thủ công,HOG + Softmax,0.377,0.374,0.292,10,8,12,10.0,14.0
+hog_svm,Thủ công,HOG + SVM,0.382,0.351,0.325,9,11,11,10.33,8.1
+combined_softmax,Thủ công,Kết hợp + Softmax,0.372,0.356,0.341,11,10,10,10.33,4.3
+combined_svm,Thủ công,Kết hợp + SVM,0.389,0.359,0.353,8,9,9,8.67,5.2
+oralcnn_s,CNN,OralCNN-S,0.497,0.592,0.512,4,1,2,2.33,9.5
+convnext_tiny,TL,ConvNeXt-Tiny,0.541,0.54,0.434,3,3,6,4.0,12.2
+efficientnet_b4,TL,EfficientNet-B4,0.777,0.53,0.771,1,4,1,2.0,20.3
+densenet121,TL,DenseNet-121,0.675,0.502,0.495,2,7,3,4.0,18.3
